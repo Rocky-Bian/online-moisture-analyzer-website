@@ -97,6 +97,90 @@ function SourceLink({ href, children }: { href: string; children: ReactNode }) {
   );
 }
 
+function HalogenMethodTransferArticle() {
+  return (
+    <>
+      <h2 className="mb-4 text-2xl font-bold text-primary">Transfer the complete procedure, not a temperature setting</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        A method transfer is appropriate when an established loss-on-drying procedure moves to a receiving laboratory, another analyzer, or a controlled workflow that could change how the procedure is performed or interpreted. It is not a shortcut for developing a new method, nor is it the same as a routine balance or heater check. USP <SourceLink href="https://doi.usp.org/USPNF/USPNF_M5511_04_01.html">&lt;1224&gt; Transfer of Analytical Procedures</SourceLink> defines transfer as a documented process that qualifies a receiving laboratory to perform a procedure as intended. That chapter is written for its own scope; use the principle with the laboratory&apos;s applicable specification, customer requirement, and quality system rather than treating it as a universal industrial-laboratory rule.
+      </p>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        For a halogen analyzer, the transferable procedure includes the material definition, sampling and preservation, preparation, sample mass and pan loading, heating programme, endpoint, calculation, reporting basis, data handling, and decision rule. A matching displayed temperature alone does not establish that two laboratories generate comparable loss-on-drying results. If the approved method is an oven method, a water-specific method, or a named standard, retain that method&apos;s requirements and use its formal change process.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">First decide which activity you actually need</h2>
+      <div className="mb-8 overflow-x-auto rounded-sm border border-border">
+        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+          <thead className="bg-primary text-white">
+            <tr><th className="px-4 py-3 font-semibold">Situation</th><th className="px-4 py-3 font-semibold">Primary question</th><th className="px-4 py-3 font-semibold">Appropriate evidence</th></tr>
+          </thead>
+          <tbody className="text-primary/80">
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Routine verification</th><td className="border-t border-border px-4 py-4">Is the established instrument still functioning within the laboratory&apos;s approved checks?</td><td className="border-t border-border px-4 py-4">Documented mass, heating, and any whole-system checks for the actual instrument and quality plan.</td></tr>
+            <tr className="bg-surface"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Method transfer</th><td className="border-t border-border px-4 py-4">Can the receiving laboratory or analyzer perform the unchanged, approved procedure for its intended decision?</td><td className="border-t border-border px-4 py-4">Risk assessment, controlled procedure handover, trained users, and comparative evidence using representative material.</td></tr>
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Method change or redevelopment</th><td className="border-t border-border px-4 py-4">Has the sample path, heating programme, endpoint, reporting basis, material, or intended use changed?</td><td className="border-t border-border px-4 py-4">A documented change assessment and the level of development, comparison, or revalidation justified by the risk.</td></tr>
+            <tr className="bg-surface"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Online-model work</th><td className="border-t border-border px-4 py-4">Does a laboratory result represent the time-aligned process material used for calibration or verification?</td><td className="border-t border-border px-4 py-4">A defined pairing, sampling, preservation, timing, and comparator plan in addition to laboratory method evidence.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        ICH Q2(R2) states that, when a validated analytical procedure is transferred to another laboratory, the appropriate evidence may include partial or full revalidation, comparative analysis of representative samples, or a justification for no additional transfer experiments. <SourceLink href="https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf">Its transfer section</SourceLink> is pharmaceutical guidance, but it gives a useful risk-based model: identify the procedure characteristics affected by the change and choose evidence proportionate to the decision at risk. It does not prescribe one generic duplicate count or acceptance percentage for every thermal moisture application.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Build the transfer plan before testing routine material</h2>
+      <ol className="mb-6 list-decimal space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:font-semibold marker:text-accent">
+        <li><strong>Write the intended use and decision:</strong> state whether the result supports incoming inspection, process adjustment, release, complaint investigation, or an online moisture reference. Record the required property and basis: a thermal loss-on-drying result is not automatically a water result.</li>
+        <li><strong>Freeze the sending procedure:</strong> identify the approved method revision, sample source and hold time, preparation, pan, portion-mass range, heating programme, endpoint, calculation, report format, and acceptance or escalation rule. Preserve the source records and any known material limitations.</li>
+        <li><strong>Map the differences:</strong> document the receiving analyzer model and software, accessories, environment, analyst training, sample logistics, data system, and applicable local requirements. Classify changes that could affect sampling, weighing, heat transfer, endpoint behavior, or reporting.</li>
+        <li><strong>Select representative material deliberately:</strong> cover the material states and decision range that matter, including relevant grades, particle sizes, formulations, or low/typical/high moisture conditions. Do not declare transfer success from one convenient, homogeneous sample.</li>
+        <li><strong>Predefine the comparison:</strong> specify independent preparation, run order, blinding where practical, records to retain, the precision and agreement calculations, investigation process, and acceptance rule before reviewing results.</li>
+        <li><strong>Approve, train, and monitor:</strong> release the receiving procedure only after the designated technical and quality review. Retain the transfer report, train users to the controlled version, and trend early routine performance for evidence that was not visible in the study.</li>
+      </ol>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Eurachem&apos;s <SourceLink href="https://www.eurachem.org/index.php/publications/guides/mv">2025 method-validation guide</SourceLink> describes fitness for purpose, verification, sampling, sample handling, validation characteristics, and documentation as connected parts of method evidence. Use it to structure the plan, but obtain competent quality or regulatory review when a specification, accreditation scope, customer contract, or regulated product defines stricter requirements.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Compare results without hiding a changed measurand</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        The comparison should test the result that routine users will actually report. Collect and preserve material under the approved sampling plan, prepare independent portions, record the pan load and programme, and retain the individual result and drying curve where available. Review both the average difference and the spread of results in the decision range. A close average can conceal poor portion-to-portion precision; a consistent difference can be meaningful even when each laboratory is internally repeatable.
+      </p>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Do not silently “correct” a receiving result to force agreement. First investigate whether the two laboratories used the same sample state, reporting basis, programme, endpoint, and calculation. If the transfer includes a change to any of those elements, record it as a method change and decide whether bridging, partial revalidation, or a new material-specific development study is needed. ALZRO&apos;s <Link href="/blog/halogen-moisture-analyzer-method-development-validation" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">method-development workflow</Link> explains how to establish a procedure when the method itself is changing.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Keep transfer evidence separate from instrument and online evidence</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Before transfer testing, confirm that the receiving <Link href="/products/halogen-moisture-analyzer-al-1201" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">halogen moisture analyzer</Link> has completed the laboratory&apos;s approved weighing, heating, and maintenance checks. Those checks support instrument readiness, but do not by themselves show that the laboratory procedure transfers. Conversely, a successful transfer does not replace ongoing routine verification. Use the <Link href="/blog/halogen-moisture-analyzer-routine-verification" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">risk-based verification plan</Link> for the continuing control of the instrument.
+      </p>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        If the laboratory value will calibrate or verify an online NIR or microwave system, add the process dimension explicitly. A transferred procedure can still fail as an online reference when the collected portion, sensor average, travel delay, sealing, or laboratory hold time do not describe the same material interval. Apply ALZRO&apos;s <Link href="/blog/online-moisture-analyzer-reference-sampling-plan" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">reference-sampling plan</Link> before accepting an apparent online-model disagreement as a sensor issue.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Transfer-readiness checklist</h2>
+      <ul className="mb-6 list-disc space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:text-accent">
+        <li>The approved source procedure, intended decision, reporting basis, and change scope are documented.</li>
+        <li>The receiving analyzer, accessories, users, environment, data path, and sample logistics have been assessed.</li>
+        <li>Representative material and independently prepared portions cover the real decision range.</li>
+        <li>The comparison protocol, records, and acceptance or investigation rules were approved before results were reviewed.</li>
+        <li>The laboratory has distinguished an unchanged-procedure transfer from a procedure revision or an online-reference sampling study.</li>
+        <li>Quality review, training, controlled documents, early-use monitoring, and re-evaluation triggers are defined.</li>
+      </ul>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Recommendation</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Transfer a halogen loss-on-drying method only after confirming what is unchanged, what has changed, and what decision the result must support. Use representative material, independent portions, predefined evidence, and a formal record rather than copying a temperature and accepting a few convenient duplicates. When the procedure or the material path changes, treat that as change control—not a routine transfer. For a new AL-1201 method, a laboratory move, or an online-reference workflow, request a <Link href="/contact?type=recommendation" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">method evaluation</Link> with the current procedure, material, decision range, and comparator data.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Sources</h2>
+      <ul className="mb-8 list-disc space-y-3 pl-6 text-sm leading-relaxed text-primary/80 marker:text-accent">
+        <li><SourceLink href="https://doi.usp.org/USPNF/USPNF_M5511_04_01.html">USP–NF &lt;1224&gt;, Transfer of Analytical Procedures</SourceLink>. Definition and documented-transfer framework for qualifying a receiving laboratory to perform an originating procedure as intended.</li>
+        <li><SourceLink href="https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf">ICH Q2(R2), Validation of Analytical Procedures (2023)</SourceLink>. Lifecycle and transfer considerations, including comparative analysis and risk-based partial or full revalidation.</li>
+        <li><SourceLink href="https://www.eurachem.org/index.php/publications/guides/mv">Eurachem, The Fitness for Purpose of Analytical Methods (2025)</SourceLink>. Generic guidance on fitness for purpose, method verification and validation, sampling, sample handling, and documentation.</li>
+        <li><SourceLink href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q7a-good-manufacturing-practice-guidance-active-pharmaceutical-ingredients">FDA Q7A Good Manufacturing Practice Guidance</SourceLink>. Change-control context for regulated API manufacturing; apply only where its scope and the laboratory&apos;s obligations are relevant.</li>
+      </ul>
+    </>
+  );
+}
+
 function HalogenTroubleshootingArticle() {
   return (
     <>
@@ -3346,6 +3430,7 @@ export default async function BlogPostPage({ params }: Props) {
   const paragraphs = getArticleContent(slug);
   const isHalogenMethodArticle = slug === "halogen-moisture-analyzer-method-development-validation";
   const isHalogenEndpointSettingsArticle = slug === "halogen-moisture-analyzer-endpoint-settings";
+  const isHalogenMethodTransferArticle = slug === "halogen-moisture-analyzer-method-transfer";
   const isHalogenTroubleshootingArticle = slug === "halogen-moisture-analyzer-troubleshooting-unexpected-results";
   const isHalogenSafetyVolatileSamplesArticle = slug === "halogen-moisture-analyzer-safety-volatile-samples";
   const isHalogenSamplePreparationArticle = slug === "halogen-moisture-analyzer-sample-preparation";
@@ -3404,6 +3489,8 @@ export default async function BlogPostPage({ params }: Props) {
           </p>
           {slug === "wood-fiberboard-hot-press-moisture-control" ? (
             <WoodFiberboardArticle />
+          ) : isHalogenMethodTransferArticle ? (
+            <HalogenMethodTransferArticle />
           ) : isHalogenTroubleshootingArticle ? (
             <HalogenTroubleshootingArticle />
           ) : isHalogenRepeatabilityReproducibilityArticle ? (
@@ -3520,7 +3607,7 @@ export default async function BlogPostPage({ params }: Props) {
             ? "Need a Measurement Plan Review?"
             : isWetBasisDryBasisArticle
               ? "Need a Measurement-Basis Review?"
-            : isHalogenMethodArticle || isHalogenSamplePreparationArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle
+            : isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle
               ? "Need a Method Evaluation?"
               : "Need Help with Your Application?"
         }
@@ -3529,7 +3616,7 @@ export default async function BlogPostPage({ params }: Props) {
             ? "Share the material, current comparator method, moisture range, and quality decision. We can help assess a suitable sampling and measurement workflow."
             : isWetBasisDryBasisArticle
               ? "Share the material, specification wording, current method, reporting basis, and intended decision. We can help assess a suitable workflow."
-            : isHalogenMethodArticle || isHalogenSamplePreparationArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle
+            : isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle
               ? "Share the material, current comparator method, moisture range, and quality decision. We can help assess a suitable sample-testing workflow."
               : "Share your material, measurement point, and moisture target, and we can help you judge whether online measurement is a good fit."
         }
@@ -3538,12 +3625,12 @@ export default async function BlogPostPage({ params }: Props) {
             ? "Request Measurement Review"
             : isWetBasisDryBasisArticle
               ? "Request Basis Review"
-            : isHalogenMethodArticle || isHalogenSamplePreparationArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle
+            : isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle
               ? "Request Method Evaluation"
               : "Talk to Engineer"
         }
         primaryHref={
-          isHalogenMethodArticle || isHalogenSamplePreparationArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle || isOnlineReferenceSamplingArticle || isWetBasisDryBasisArticle
+          isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle || isOnlineReferenceSamplingArticle || isWetBasisDryBasisArticle
             ? "/contact?type=recommendation"
             : "/contact?type=engineer"
         }

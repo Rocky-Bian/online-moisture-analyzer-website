@@ -13,6 +13,28 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "halogen-moisture-analyzer-method-transfer",
+    title: "Halogen Moisture Analyzer Method Transfer: Bring a Loss-on-Drying Procedure to a New Lab or Instrument",
+    excerpt:
+      "Laboratory managers, quality teams, and process engineers should treat a halogen loss-on-drying method transfer as a documented decision to show that a receiving laboratory or analyzer can perform the established procedure for its intended use. Freeze the approved sample path and method settings, assess what has changed, train the receiving team, and compare representative, independently prepared material before routine release or online-reference use. This guide is for a move to another laboratory, analyzer, or controlled workflow—not ordinary instrument checks or new-method development. The main limitation is that no universal replicate count or acceptance limit proves success: the material, specified method, decision risk, and quality-system requirements determine the evidence needed.",
+    metaDescription:
+      "Transfer a halogen loss-on-drying method to a new laboratory or analyzer with risk assessment, representative samples, comparative testing, and change control.",
+    content: "technical guide",
+    category: "Laboratory Quality Guide",
+    author: "Application Engineering Team",
+    publishedAt: "2026-11-23",
+    readTime: "9 min",
+    tags: [
+      "halogen moisture analyzer method transfer",
+      "loss on drying method transfer",
+      "laboratory method change control",
+      "moisture analyzer method verification",
+      "halogen analyzer qualification",
+      "laboratory moisture method validation",
+      "online moisture reference method",
+    ],
+  },
+  {
     slug: "halogen-moisture-analyzer-troubleshooting-unexpected-results",
     title: "Halogen Moisture Analyzer Troubleshooting: Investigate Unexpected Loss-on-Drying Results",
     excerpt:
