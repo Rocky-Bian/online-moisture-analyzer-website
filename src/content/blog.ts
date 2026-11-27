@@ -13,6 +13,28 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "halogen-moisture-analyzer-cleaning-maintenance",
+    title: "Halogen Moisture Analyzer Cleaning and Maintenance: Protect Results Without Creating New Risk",
+    excerpt:
+      "Laboratory supervisors and analysts should clean a halogen moisture analyzer with a documented, instrument-specific routine: make the unit safe and cool, remove loose residue without driving it into the instrument, clean only accessible parts with approved materials, reassemble correctly, and perform the required return-to-service checks. This guide is for routine contamination control and preventive care of a sample-based loss-on-drying analyzer; it does not authorize opening the housing, servicing electrical components, or using a cleaning method not approved by the manufacturer. The main limitation is that cleaning does not validate the material method or prove a result is water-specific: loss on drying remains the mass driven off under the stated conditions.",
+    metaDescription:
+      "Clean and maintain a halogen moisture analyzer safely: contamination control, removable parts, approved cleaning materials, records, and return-to-service checks.",
+    content: "technical guide",
+    category: "Laboratory Maintenance Guide",
+    author: "Application Engineering Team",
+    publishedAt: "2026-11-27",
+    readTime: "8 min",
+    tags: [
+      "halogen moisture analyzer cleaning",
+      "moisture analyzer maintenance",
+      "loss on drying contamination control",
+      "halogen analyzer preventive maintenance",
+      "laboratory moisture analyzer care",
+      "moisture analyzer cleaning procedure",
+      "halogen analyzer return to service",
+    ],
+  },
+  {
     slug: "halogen-moisture-analyzer-method-transfer",
     title: "Halogen Moisture Analyzer Method Transfer: Bring a Loss-on-Drying Procedure to a New Lab or Instrument",
     excerpt:

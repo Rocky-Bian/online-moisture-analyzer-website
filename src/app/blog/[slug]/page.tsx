@@ -3184,6 +3184,81 @@ function HalogenSamplePreparationArticle() {
   );
 }
 
+function HalogenCleaningMaintenanceArticle() {
+  return (
+    <>
+      <h2 className="mb-4 text-2xl font-bold text-primary">Treat cleaning as contamination control, not a cosmetic task</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        A halogen moisture analyzer combines an analytical balance with a heating chamber. Sample residue can therefore matter in two ways: it can transfer material between tests, and it can affect the heating or weighing conditions on which a loss-on-drying result depends. A published METTLER TOLEDO manual advises regular cleaning of the temperature sensor and protective glass to support precise results, while its current HX204 instructions also identify the fan grill and, where fitted, dust filter as maintenance points. <SourceLink href="https://www.mt.com/mt_ext_files/Editorial/Generic/1/HB_43_2003_0x000010083f7a7bd74000931d_files/HB43-BA-e-11780531A.pdf">Those manuals</SourceLink> are useful examples—not instructions for every ALZRO instrument.
+      </p>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Start with the laboratory&apos;s approved procedure and the actual analyzer manual. Do not treat a successful wipe-down as proof that a material method remains valid. USP <SourceLink href="https://doi.usp.org/USPNF/USPNF_M99510_02_01.html">&lt;731&gt; Loss on Drying</SourceLink> defines the result as volatile matter driven off under specified conditions; cleaning cannot show what the lost mass was, correct an unsuitable temperature, or make a non-representative test portion representative.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Separate operator cleaning from service work</h2>
+      <div className="mb-8 overflow-x-auto rounded-sm border border-border">
+        <table className="w-full min-w-[720px] border-collapse text-left text-sm">
+          <thead className="bg-primary text-white">
+            <tr><th className="px-4 py-3 font-semibold">Activity</th><th className="px-4 py-3 font-semibold">Typical scope</th><th className="px-4 py-3 font-semibold">Control point</th></tr>
+          </thead>
+          <tbody className="text-primary/80">
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Between-sample cleanup</th><td className="border-t border-border px-4 py-4">Remove the disposable pan and permitted loose residue; inspect the pan support and chamber for carryover.</td><td className="border-t border-border px-4 py-4">Protect the next sample and do not spread powder into openings or the balance area.</td></tr>
+            <tr className="bg-surface"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Scheduled operator cleaning</th><td className="border-t border-border px-4 py-4">Clean user-removable shields, supports, glass, exterior surfaces, or filters only as the model manual permits.</td><td className="border-t border-border px-4 py-4">Use the named materials and reassemble every component in its correct position.</td></tr>
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Service or repair</th><td className="border-t border-border px-4 py-4">Work inside the housing, electrical repair, heater replacement, fault diagnosis, or a damaged safety component.</td><td className="border-t border-border px-4 py-4">Stop use and refer the work to qualified personnel or the manufacturer&apos;s authorized service route.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        The boundary is deliberate. Sartorius&apos;s MA160 operating instructions say to disconnect power before cleaning, prevent dust or liquid entering the analyzer, and not open the housing because its internal parts are not operator-cleanable, repairable, or replaceable. <SourceLink href="https://shop.sartorius.com/medias/Sartorius-Moisture-Analyzer.pdf?context=bWFzdGVyfGRvY3VtZW50c3w4NDA3Njc2fGFwcGxpY2F0aW9uL3BkZnxhREUxTDJneU5DODVOakl5TWpVME1UVTNPRFUwfGQyZmY3Zjk2NTRkYjY3NTU1ZjQ2NTEwMjg2NDE1YmNiMWY2NzAwMWFjOThhNDQzZjJiOWUzNGYzNGMxYjVhMjY)">Its operator guidance</SourceLink> illustrates why a local work instruction must say what is accessible and when to escalate.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Use a safe, model-specific cleaning sequence</h2>
+      <ol className="mb-6 list-decimal space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:font-semibold marker:text-accent">
+        <li><strong>Make the analyzer safe:</strong> end the measurement, allow the heating module and sample chamber to cool, disconnect power if the approved instructions require it, and apply any laboratory controls for the tested material.</li>
+        <li><strong>Identify the residue:</strong> record unusual buildup, corrosion, sticky deposits, spilled liquid, damaged glass, or a suspected hazardous residue before deciding that routine cleaning is suitable. Follow the material safety information and laboratory waste route.</li>
+        <li><strong>Remove only permitted components:</strong> take out the pan, pan support, heat shield, glass, reflector, or filter only where the current model documentation authorizes operator removal. Keep fasteners and parts together to prevent incorrect reassembly.</li>
+        <li><strong>Use approved materials sparingly:</strong> follow the instrument manual on cloth, tissue, cleaning agent, and solvent compatibility. Do not spray or pour liquid into the unit, use abrasives, or improvise with a strong solvent because another analyzer manual permits it.</li>
+        <li><strong>Inspect and reassemble:</strong> make sure that the chamber is dry, components are seated correctly, and nothing is touching the lamp, sensor, balance mechanism, or moving lid. Escalate a cracked protective glass, damaged seal, loose part, or persistent contamination.</li>
+        <li><strong>Return under control:</strong> power up and perform the inspection, warm-up, and documented functional checks required by the model and laboratory procedure before the analyzer returns to quality decisions.</li>
+      </ol>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Details that seem interchangeable are not. One METTLER TOLEDO manual warns that liquid entering the housing, unsuitable agents, solvents, or abrasives can damage an analyzer, and directs users to lightly moistened lint-free materials and wipe spills promptly. It also warns not to touch the halogen lamp, because contamination can make heat distribution uneven and distort results. <SourceLink href="https://www.mt.com/dam/P5/labtec/05_Moisture_Analyzer/00_Family/05_Documents/08_Other/User-Manual/UM-HE73/UM-HE73-en.pdf">The HE73 manual</SourceLink> is an equipment-specific example; use the actual model&apos;s reference manual as the controlling source.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Set the interval from material risk and actual evidence</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        A fixed calendar alone is usually a weak maintenance plan. Increase cleaning and inspection attention when powders are dusty, samples splatter or foam, sticky materials contact removable parts, corrosive residues are possible, throughput is high, or different products are run on the same instrument. Conversely, do not extend an interval merely because the exterior looks clean: inspect the chamber and the manufacturer-designated airflow or optical areas. NIST&apos;s measurement-practice resources emphasize that environmental and handling factors affect weighing operations; they support documenting the actual conditions rather than assuming an instrument is isolated from them. <SourceLink href="https://www.nist.gov/pml/owm/laboratory-metrology/documentary-standards-and-resources/gmps">NIST&apos;s GMP index</SourceLink> is useful general context, not a moisture-analyzer cleaning schedule.
+      </p>
+      <div className="mb-6 rounded-sm border border-border bg-surface p-6">
+        <h3 className="text-lg font-bold text-primary">A practical cleaning record</h3>
+        <ul className="mt-4 list-disc space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:text-accent">
+          <li>Analyzer ID, date, operator, reason for cleaning, and material or product family where relevant.</li>
+          <li>Residue observed, accessible components cleaned, approved agent or consumable used, and any part replaced.</li>
+          <li>Condition after reassembly, required inspection or check result, reviewer, and release or service decision.</li>
+          <li>Recurring patterns such as the same product, location, residue, or component that may require a revised method, containment, or service assessment.</li>
+        </ul>
+      </div>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Cleaning and verification answer different questions</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Cleaning controls visible residue and helps protect the instrument&apos;s intended operating condition. Verification provides separate evidence about balance, heating, or whole-system performance. After a spill, heavy buildup, disassembly beyond routine scope, damaged component, abnormal check, or result complaint, follow the quality system&apos;s hold and investigation process rather than relying on cleaning alone. ALZRO&apos;s <Link href="/blog/halogen-moisture-analyzer-routine-verification" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">risk-based verification guide</Link> explains the complementary mass, heater, and whole-system checks.
+      </p>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        For routine product work, cleaning also belongs beside controlled handling of the test portion. Read the <Link href="/blog/halogen-moisture-analyzer-sample-preparation" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">sample-preparation guide</Link> before treating a clean analyzer as a complete answer to carryover or variability. For a material-specific maintenance or method review, request a <Link href="/contact?type=recommendation" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">sample and method evaluation</Link> with the material safety information, current analyzer model, approved procedure, residue observed, and the quality decision affected.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Sources</h2>
+      <ul className="mb-8 list-disc space-y-3 pl-6 text-sm leading-relaxed text-primary/80 marker:text-accent">
+        <li><SourceLink href="https://doi.usp.org/USPNF/USPNF_M99510_02_01.html">USP &lt;731&gt; Loss on Drying</SourceLink>. Defines loss on drying as volatile matter driven off under specified conditions, rather than a universal water result.</li>
+        <li><SourceLink href="https://www.mt.com/dam/P5/labtec/05_Moisture_Analyzer/00_Family/05_Documents/08_Other/User-Manual/UM-HE73/UM-HE73-en.pdf">METTLER TOLEDO HE73 Moisture Analyzer User Manual</SourceLink>. Model-specific cleaning precautions for lint-free materials, liquids, cleaning agents, protective glass, and halogen lamp handling.</li>
+        <li><SourceLink href="https://www.mt.com/dam/product_organizations/laboratory_weighing/moisture/products/firefox/documentation/en/30019565_HX204_OperatingInstructions_EN.pdf">METTLER TOLEDO HX204 Operating Instructions</SourceLink>. Model-specific maintenance examples covering removable protective glass, fan-grill cleaning, and dust-filter inspection.</li>
+        <li><SourceLink href="https://shop.sartorius.com/medias/Sartorius-Moisture-Analyzer.pdf?context=bWFzdGVyfGRvY3VtZW50c3w4NDA3Njc2fGFwcGxpY2F0aW9uL3BkZnxhREUxTDJneU5DODVOakl5TWpVME1UVTNPRFUwfGQyZmY3Zjk2NTRkYjY3NTU1ZjQ2NTEwMjg2NDE1YmNiMWY2NzAwMWFjOThhNDQzZjJiOWUzNGYzNGMxYjVhMjY)">Sartorius MA160 Operating Instructions</SourceLink>. Model-specific operator boundary, electrical safety, and housing-cleaning guidance.</li>
+        <li><SourceLink href="https://www.nist.gov/pml/owm/laboratory-metrology/documentary-standards-and-resources/gmps">NIST Good Measurement Practices</SourceLink>. General weighing context on environmental and handling influences; not a halogen-analyzer maintenance procedure.</li>
+      </ul>
+    </>
+  );
+}
+
 function HalogenRoutineVerificationArticle() {
   return (
     <>
@@ -3434,6 +3509,7 @@ export default async function BlogPostPage({ params }: Props) {
   const isHalogenTroubleshootingArticle = slug === "halogen-moisture-analyzer-troubleshooting-unexpected-results";
   const isHalogenSafetyVolatileSamplesArticle = slug === "halogen-moisture-analyzer-safety-volatile-samples";
   const isHalogenSamplePreparationArticle = slug === "halogen-moisture-analyzer-sample-preparation";
+  const isHalogenCleaningMaintenanceArticle = slug === "halogen-moisture-analyzer-cleaning-maintenance";
   const isHalogenRoutineVerificationArticle = slug === "halogen-moisture-analyzer-routine-verification";
   const isHalogenVsKarlFischerArticle = slug === "halogen-moisture-analyzer-vs-karl-fischer";
   const isHalogenVsOvenDryingArticle = slug === "halogen-moisture-analyzer-vs-oven-drying";
@@ -3509,6 +3585,8 @@ export default async function BlogPostPage({ params }: Props) {
             <HalogenVsKarlFischerArticle />
           ) : slug === "halogen-moisture-analyzer-sample-preparation" ? (
             <HalogenSamplePreparationArticle />
+          ) : isHalogenCleaningMaintenanceArticle ? (
+            <HalogenCleaningMaintenanceArticle />
           ) : slug === "halogen-moisture-analyzer-routine-verification" ? (
             <HalogenRoutineVerificationArticle />
           ) : slug === "halogen-moisture-analyzer-method-development-validation" ? (
@@ -3607,7 +3685,7 @@ export default async function BlogPostPage({ params }: Props) {
             ? "Need a Measurement Plan Review?"
             : isWetBasisDryBasisArticle
               ? "Need a Measurement-Basis Review?"
-            : isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle
+            : isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenCleaningMaintenanceArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle
               ? "Need a Method Evaluation?"
               : "Need Help with Your Application?"
         }
@@ -3616,7 +3694,7 @@ export default async function BlogPostPage({ params }: Props) {
             ? "Share the material, current comparator method, moisture range, and quality decision. We can help assess a suitable sampling and measurement workflow."
             : isWetBasisDryBasisArticle
               ? "Share the material, specification wording, current method, reporting basis, and intended decision. We can help assess a suitable workflow."
-            : isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle
+            : isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenCleaningMaintenanceArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle
               ? "Share the material, current comparator method, moisture range, and quality decision. We can help assess a suitable sample-testing workflow."
               : "Share your material, measurement point, and moisture target, and we can help you judge whether online measurement is a good fit."
         }
@@ -3625,12 +3703,12 @@ export default async function BlogPostPage({ params }: Props) {
             ? "Request Measurement Review"
             : isWetBasisDryBasisArticle
               ? "Request Basis Review"
-            : isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle
+            : isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenCleaningMaintenanceArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle
               ? "Request Method Evaluation"
               : "Talk to Engineer"
         }
         primaryHref={
-          isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle || isOnlineReferenceSamplingArticle || isWetBasisDryBasisArticle
+          isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenCleaningMaintenanceArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle || isOnlineReferenceSamplingArticle || isWetBasisDryBasisArticle
             ? "/contact?type=recommendation"
             : "/contact?type=engineer"
         }
