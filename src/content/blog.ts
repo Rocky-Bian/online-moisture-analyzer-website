@@ -13,6 +13,28 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "halogen-moisture-analyzer-data-integrity-records",
+    title: "Halogen Moisture Analyzer Data Integrity: Build a Defensible Loss-on-Drying Record",
+    excerpt:
+      "Laboratory managers, analysts, and quality teams should treat each halogen loss-on-drying result as a reconstructable measurement record: connect the identified sample and approved method version to the original analyzer output, the instrument-status evidence, any deviation or repeat, and the reviewer decision. This guide is for laboratories that use sample-based moisture results for incoming inspection, process support, release, or online-reference work. The main limitation is that a complete record does not make a loss-on-drying result water-specific, representative, or automatically compliant with a regulated sector; the applicable specification, governing requirements, and material-specific method still control.",
+    metaDescription:
+      "Build defensible halogen moisture analyzer records: original results, sample and method traceability, review, changes, retests, electronic data, and audits.",
+    content: "technical guide",
+    category: "Laboratory Quality Guide",
+    author: "Application Engineering Team",
+    publishedAt: "2026-11-30",
+    readTime: "9 min",
+    tags: [
+      "halogen moisture analyzer data integrity",
+      "loss on drying test records",
+      "laboratory moisture result traceability",
+      "moisture analyzer electronic records",
+      "loss on drying audit trail",
+      "laboratory method version control",
+      "moisture test review checklist",
+    ],
+  },
+  {
     slug: "halogen-moisture-analyzer-cleaning-maintenance",
     title: "Halogen Moisture Analyzer Cleaning and Maintenance: Protect Results Without Creating New Risk",
     excerpt:

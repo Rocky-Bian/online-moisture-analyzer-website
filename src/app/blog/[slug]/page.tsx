@@ -3184,6 +3184,95 @@ function HalogenSamplePreparationArticle() {
   );
 }
 
+function HalogenDataIntegrityArticle() {
+  return (
+    <>
+      <h2 className="mb-4 text-2xl font-bold text-primary">A result is defensible only when its route can be reconstructed</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        A halogen analyzer display is only one part of a loss-on-drying result. To support a quality decision, the laboratory should be able to connect the displayed or exported value to the sample identity and condition, approved method revision, analyzer and operator, original output, instrument-status evidence, any calculation or transcription, review, and any deviation or repeat. NIST explains that metrological traceability belongs to a measurement <em>result</em>, not to an instrument or laboratory, and that the provider must document the measurement system and the chain of calibrations used for a traceability claim. <SourceLink href="https://www.nist.gov/metrology/metrological-traceability">Its guidance</SourceLink> is metrology context, not a claim that every loss-on-drying result is SI-traceable.
+      </p>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        This is a practical record-design guide for industrial and quality-control laboratories. It does not impose pharmaceutical GMP or electronic-record rules on other sectors. If a product specification, customer agreement, accreditation scope, or regulation names a method, record format, retention period, or approval process, that requirement takes priority. A complete record also cannot prove that the lost mass was water, that the test portion represented a larger lot, or that a method is fit for a new material.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Record the measurement event, not just the final percentage</h2>
+      <div className="mb-8 overflow-x-auto rounded-sm border border-border">
+        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+          <thead className="bg-primary text-white">
+            <tr><th className="px-4 py-3 font-semibold">Record layer</th><th className="px-4 py-3 font-semibold">Evidence to retain</th><th className="px-4 py-3 font-semibold">Question it answers</th></tr>
+          </thead>
+          <tbody className="text-primary/80">
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Sample and decision</th><td className="border-t border-border px-4 py-4">Sample or lot ID, collection point and time where relevant, material state, requested property and basis, specification or intended use.</td><td className="border-t border-border px-4 py-4">What material and decision does this result describe?</td></tr>
+            <tr className="bg-surface"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Controlled method</th><td className="border-t border-border px-4 py-4">Procedure ID and revision, sample mass or range, preparation, heating programme, endpoint, calculation, units, and repeat rule.</td><td className="border-t border-border px-4 py-4">Which exact procedure generated the value?</td></tr>
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Original observation</th><td className="border-t border-border px-4 py-4">Analyzer ID, operator, start and completion time, original printout or electronic output, raw mass-loss result, and any instrument message.</td><td className="border-t border-border px-4 py-4">Can the reported number be traced back to what the instrument produced?</td></tr>
+            <tr className="bg-surface"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Measurement status</th><td className="border-t border-border px-4 py-4">Relevant balance, heating, or whole-system check status; reference-material or calibration records where the laboratory makes such claims.</td><td className="border-t border-border px-4 py-4">Was the measurement system under the planned controls?</td></tr>
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Review and exceptions</th><td className="border-t border-border px-4 py-4">Reviewer, decision, correction or transcription check, deviation, repeat or invalidation reason, investigation, and approval.</td><td className="border-t border-border px-4 py-4">Was the result handled consistently when something differed from plan?</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        The appropriate depth of detail follows the risk of the decision. A fast process-support check may need a lighter record than a release, contractual, or regulated result, but both should preserve the identity of the sample, method, result, and operator. Define the controlled loss-on-drying method first; ALZRO&apos;s <Link href="/blog/halogen-moisture-analyzer-method-development-validation" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">method-development workflow</Link> explains why temperature, sample preparation, mass, endpoint, and reporting basis belong together.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Keep original output and reported result connected</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Do not let a manually copied percentage become the only surviving result. Retain the original analyzer printout, electronic export, or controlled contemporaneous record, and link it to the worksheet, laboratory information system entry, certificate, or production log that carries the reported value. If the result is transcribed, identify who entered it and how the entry was checked. If a calculation, conversion, rounding rule, or result-basis change is applied, preserve the input and approved rule rather than only the final number.
+      </p>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        This matters particularly where a halogen result supports an online model. Record the sample point, collection interval, material delay, online averaging interval, and laboratory result together. A laboratory test on an identified portion and an online value on a moving stream are different observations until the pairing plan proves they describe the same material interval. Use the <Link href="/blog/online-moisture-analyzer-reference-sampling-plan" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">online reference sampling plan</Link> to design that connection before comparing values.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Separate a correction, a repeat, and an investigation</h2>
+      <ul className="mb-6 list-disc space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:text-accent">
+        <li><strong>Clerical correction:</strong> preserve the original entry, identify the correct value, state why the correction was necessary, and record the person and date. Do not erase the original evidence.</li>
+        <li><strong>Planned replicate:</strong> retain every replicate and apply the method&apos;s pre-defined averaging, acceptance, or repeat rule. A later result is not automatically entitled to replace an earlier valid result.</li>
+        <li><strong>Unplanned retest:</strong> document the trigger before retesting, such as a documented sample-handling departure, analyzer alert, or procedural error. Assess both the original and the new result under the quality system.</li>
+        <li><strong>Invalidation or investigation:</strong> keep the original record, evidence, investigation conclusion, impact assessment, and release decision together. Do not rely on a verbal explanation or an unexplained discarded printout.</li>
+      </ul>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        FDA&apos;s data-integrity guidance is directed to drug CGMP operations, but its risk-based principle is useful at the boundary: the level of data controls should reflect the possible effect on product quality and record integrity. <SourceLink href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers">FDA&apos;s scope and guidance</SourceLink> should not be applied as a generic regulation outside its field. For a general moisture laboratory, the practical lesson is to decide the exception path before a surprising result creates pressure to find a preferred number.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Choose paper, electronic, or hybrid controls deliberately</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Paper is not inherently less controlled, and electronic capture is not inherently more controlled. Select a system that can preserve the relevant original content, link it to the sample and method, restrict or document changes as appropriate, remain readable for the required retention period, and support review. An analyzer with a printer or RS-232 output may provide a useful first-capture record, but it does not by itself prove that every transfer, spreadsheet, shared folder, or database is controlled. Confirm the installed analyzer&apos;s actual functions and the laboratory&apos;s records process before making any audit-trail or electronic-signature claim.
+      </p>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Where electronic records support a regulated decision, apply the rules that actually govern that laboratory. FDA notes that audit trails or other controls may be appropriate when users normally create, modify, or delete regulated records, and recommends a documented risk assessment based on the effect on product quality, safety, and record integrity. <SourceLink href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/part-11-electronic-records-electronic-signatures-scope-and-application">Its Part 11 scope guidance</SourceLink> is a regulatory reference for applicable FDA records, not a certification of ALZRO equipment or a universal rule for industrial testing.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Review the record before the result drives action</h2>
+      <div className="mb-6 rounded-sm border border-border bg-surface p-6">
+        <h3 className="text-lg font-bold text-primary">Pre-release review checklist</h3>
+        <ul className="mt-4 list-disc space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:text-accent">
+          <li>Sample identity, collection conditions, requested property, and reporting basis match the decision.</li>
+          <li>The method ID and revision match the material and intended use; sample mass, programme, endpoint, and units are complete.</li>
+          <li>The original analyzer output is available and agrees with the reported value and any calculation or conversion.</li>
+          <li>The analyzer was within the laboratory&apos;s current check and maintenance controls, or the exception is assessed.</li>
+          <li>All replicates, repeats, deviations, alarms, and corrections are explained according to the approved procedure.</li>
+          <li>The reviewer, disposition, and any limit comparison are recorded before the result is used for release, adjustment, or model update.</li>
+        </ul>
+      </div>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Keep instrument checks distinct from the result record but connect them when their status affects a decision. ALZRO&apos;s <Link href="/blog/halogen-moisture-analyzer-routine-verification" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">risk-based routine-verification guide</Link> covers balance, heating, and whole-system checks; a passing check does not validate the material method or make a poor sample representative.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Recommendation</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Start with a one-page result-record map: sample ID and condition; controlled method version; analyzer ID and original output; check status; calculation and reported result; review; and the exception route. Test the map by asking whether a different trained person could reconstruct one important result weeks later without relying on memory. For a sample-based method or online-reference workflow review, request a <Link href="/contact?type=sample-test" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">sample or method evaluation</Link> with the material, current procedure, record flow, intended decision, and any governing specification.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Sources</h2>
+      <ul className="mb-8 list-disc space-y-3 pl-6 text-sm leading-relaxed text-primary/80 marker:text-accent">
+        <li><SourceLink href="https://www.nist.gov/metrology/metrological-traceability">NIST, Metrological Traceability: Frequently Asked Questions and NIST Policy</SourceLink>. Defines traceability as a property of a measurement result and describes the documentation and measurement-assurance elements needed to support a claim.</li>
+        <li><SourceLink href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers">U.S. FDA, Data Integrity and Compliance With Drug CGMP: Questions and Answers (2018)</SourceLink>. Drug-CGMP data-integrity guidance supporting a risk-based discussion of reliable, accurate records; use only within its regulatory scope.</li>
+        <li><SourceLink href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/part-11-electronic-records-electronic-signatures-scope-and-application">U.S. FDA, Part 11, Electronic Records; Electronic Signatures — Scope and Application</SourceLink>. Discusses documented risk assessment, record changes, audit trails, copies, and retention for applicable FDA-regulated electronic records.</li>
+        <li><SourceLink href="https://www.gov.uk/government/publications/guidance-on-gxp-data-integrity">MHRA, Guidance on GxP Data Integrity</SourceLink>. Regulatory data-governance context for GxP sectors; the official page notes that OECD guidance takes precedence for UK GLP matters.</li>
+      </ul>
+    </>
+  );
+}
+
 function HalogenCleaningMaintenanceArticle() {
   return (
     <>
@@ -3510,6 +3599,7 @@ export default async function BlogPostPage({ params }: Props) {
   const isHalogenSafetyVolatileSamplesArticle = slug === "halogen-moisture-analyzer-safety-volatile-samples";
   const isHalogenSamplePreparationArticle = slug === "halogen-moisture-analyzer-sample-preparation";
   const isHalogenCleaningMaintenanceArticle = slug === "halogen-moisture-analyzer-cleaning-maintenance";
+  const isHalogenDataIntegrityArticle = slug === "halogen-moisture-analyzer-data-integrity-records";
   const isHalogenRoutineVerificationArticle = slug === "halogen-moisture-analyzer-routine-verification";
   const isHalogenVsKarlFischerArticle = slug === "halogen-moisture-analyzer-vs-karl-fischer";
   const isHalogenVsOvenDryingArticle = slug === "halogen-moisture-analyzer-vs-oven-drying";
@@ -3587,6 +3677,8 @@ export default async function BlogPostPage({ params }: Props) {
             <HalogenSamplePreparationArticle />
           ) : isHalogenCleaningMaintenanceArticle ? (
             <HalogenCleaningMaintenanceArticle />
+          ) : isHalogenDataIntegrityArticle ? (
+            <HalogenDataIntegrityArticle />
           ) : slug === "halogen-moisture-analyzer-routine-verification" ? (
             <HalogenRoutineVerificationArticle />
           ) : slug === "halogen-moisture-analyzer-method-development-validation" ? (
