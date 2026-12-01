@@ -13,6 +13,28 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "halogen-moisture-analyzer-measurement-uncertainty",
+    title: "Halogen Moisture Analyzer Measurement Uncertainty: Make Better Loss-on-Drying Decisions",
+    excerpt:
+      "Laboratory managers, quality teams, and process engineers should estimate measurement uncertainty when a halogen loss-on-drying result is close enough to a specification, customer limit, or online-model decision that normal variation could change the outcome. Start by defining the exact result—material, sample target, preparation, heating programme, endpoint, calculation, and reporting basis—then use evidence from the whole procedure to identify and quantify meaningful sources of variation. This guide is for sample-based loss-on-drying decisions, not a promise of one universal percentage or a substitute for the named reference method. The main limitation is that uncertainty cannot make a thermogravimetric mass loss water-specific or repair a non-representative sample; the material-specific method and decision rule still govern.",
+    metaDescription:
+      "Estimate and use halogen moisture analyzer measurement uncertainty for loss-on-drying decisions, sampling, method performance, specification limits, and reporting.",
+    content: "technical guide",
+    category: "Laboratory Quality Guide",
+    author: "Application Engineering Team",
+    publishedAt: "2026-12-01",
+    readTime: "9 min",
+    tags: [
+      "halogen moisture analyzer measurement uncertainty",
+      "loss on drying uncertainty",
+      "laboratory moisture decision rule",
+      "moisture analyzer specification limit",
+      "loss on drying sampling uncertainty",
+      "halogen analyzer method performance",
+      "laboratory moisture result reporting",
+    ],
+  },
+  {
     slug: "halogen-moisture-analyzer-data-integrity-records",
     title: "Halogen Moisture Analyzer Data Integrity: Build a Defensible Loss-on-Drying Record",
     excerpt:

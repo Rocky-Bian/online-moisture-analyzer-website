@@ -3273,6 +3273,92 @@ function HalogenDataIntegrityArticle() {
   );
 }
 
+function HalogenMeasurementUncertaintyArticle() {
+  return (
+    <>
+      <h2 className="mb-4 text-2xl font-bold text-primary">Define the result before estimating its uncertainty</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Measurement uncertainty describes the dispersion of values that can reasonably be attributed to a defined measurand; it is not a statement that the analyzer is inaccurate, nor is it the same thing as a single repeatability result. NIST&apos;s <SourceLink href="https://physics.nist.gov/cuu/pdf/tn1297.pdf#page=7">Technical Note 1297</SourceLink> explains that a complete measurement result includes a quantitative uncertainty statement. For a halogen analyzer, first state what the result means: the material or lot, sampling target, preparation, portion mass, heating programme, endpoint, calculation basis, and reported loss-on-drying value. Changing any of those elements can change the measurand and the evidence needed.
+      </p>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Keep the name of the result honest. USP <SourceLink href="https://doi.usp.org/USPNF/USPNF_M99510_02_01.html">&lt;731&gt; Loss on Drying</SourceLink> defines loss on drying as volatile matter driven off under specified conditions. An uncertainty estimate therefore applies to the stated thermal result; it does not demonstrate that the mass lost was only water, establish equivalence to a named oven method, or make a small laboratory portion representative of a production batch.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Separate uncertainty from the controls that support it</h2>
+      <div className="mb-8 overflow-x-auto rounded-sm border border-border">
+        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+          <thead className="bg-primary text-white">
+            <tr><th className="px-4 py-3 font-semibold">Evidence or control</th><th className="px-4 py-3 font-semibold">Question it answers</th><th className="px-4 py-3 font-semibold">What it does not prove alone</th></tr>
+          </thead>
+          <tbody className="text-primary/80">
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Repeatability study</th><td className="border-t border-border px-4 py-4">How close are independently prepared portions under short-term, specified conditions?</td><td className="border-t border-border px-4 py-4">The full uncertainty of another analyst, day, sample state, or sampling target.</td></tr>
+            <tr className="bg-surface"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Routine instrument verification</th><td className="border-t border-border px-4 py-4">Is the balance, heater, or approved whole-system check performing as expected?</td><td className="border-t border-border px-4 py-4">That the material method, sample preparation, and sampling plan are fit for purpose.</td></tr>
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Method comparison or bias evidence</th><td className="border-t border-border px-4 py-4">Is there a meaningful difference from an appropriate comparator for the stated material and range?</td><td className="border-t border-border px-4 py-4">That every future sample has the same relationship or that thermal loss is water-specific.</td></tr>
+            <tr className="bg-surface"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Uncertainty estimate</th><td className="border-t border-border px-4 py-4">What evidence-supported dispersion applies to the defined result and decision?</td><td className="border-t border-border px-4 py-4">A reason to ignore a contract, standard, specification, or explicit decision rule.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        NIST distinguishes Type A evaluations based on statistical analysis from Type B evaluations based on other relevant information, such as prior data, calibration reports, specifications, and justified technical knowledge. Its <SourceLink href="https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-4-type-b-evaluation-standard-uncertainty">Type B guidance</SourceLink> is a useful framework, not a requirement to create a complicated spreadsheet for a low-risk process check. The estimate should be proportionate to the decision and documented well enough for another qualified person to review.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Build a cause-and-effect map for the actual workflow</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Begin with a process map rather than a generic analyzer accuracy claim. Eurachem&apos;s <SourceLink href="https://www.eurachem.org/index.php/publications/guides/quam">Quantifying Uncertainty in Analytical Measurement guide</SourceLink> sets out a sequence of specifying the measurand, identifying sources, quantifying them, combining relevant contributions, and reporting the result. For loss on drying, review the whole route from the material target to the reported value, then retain only contributors that are credible and material for the intended range and decision.
+      </p>
+      <ul className="mb-6 list-disc space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:text-accent">
+        <li><strong>Sampling and preservation:</strong> lot heterogeneity, increment selection, container closure, transport, hold time, and moisture gain or loss before testing.</li>
+        <li><strong>Preparation and portioning:</strong> mixing, particle-size change, subsampling, pan distribution, portion mass, and the time between preparation and start.</li>
+        <li><strong>Thermal procedure:</strong> approved temperature programme, endpoint, environment, residue behavior, and the response of the material to heat.</li>
+        <li><strong>Measurement system and data:</strong> weighing and heating status, calculation, rounding, transcription or data transfer, and any justified correction or comparator evidence.</li>
+      </ul>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        When the claim concerns a batch or process interval rather than only the delivered laboratory portion, sampling can be a major contributor. Eurachem&apos;s <SourceLink href="https://www.eurachem.org/index.php/publications/guides/musamp">sampling-uncertainty guide</SourceLink> treats sampling, physical preparation, and analysis as one measurement process when the measurand is defined for the sampling target. That is why a perfect balance check cannot compensate for a grab sample that misses segregation or for a portion that changed before testing.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Use study evidence that matches the intended decision</h2>
+      <ol className="mb-6 list-decimal space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:font-semibold marker:text-accent">
+        <li><strong>Set the decision and range:</strong> identify the requirement, specification limit if any, reporting basis, and whether the result supports release, incoming inspection, process adjustment, or online-reference work.</li>
+        <li><strong>Freeze a controlled procedure:</strong> record sample handling, preparation, programme, endpoint, calculations, and instrument-status checks before collecting performance data.</li>
+        <li><strong>Design representative experiments:</strong> use independently prepared material that covers the relevant moisture range and practical sources of variation, such as day, analyst, grade, or portion preparation where they belong to routine use.</li>
+        <li><strong>Review comparator evidence carefully:</strong> if bias matters, compare with an appropriate approved method or reference and document why it is suitable. Do not apply a correction merely to make results agree.</li>
+        <li><strong>Calculate and review:</strong> combine only justified contributions using a documented approach, check whether one source dominates, and approve the estimate for its stated range and use.</li>
+        <li><strong>Maintain the estimate:</strong> reassess after a material, supplier, procedure, analyzer, sample route, or decision-rule change, and use control data to detect whether the established evidence remains applicable.</li>
+      </ol>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        The existing <Link href="/blog/halogen-moisture-analyzer-repeatability-reproducibility" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">repeatability and intermediate-precision guide</Link> can help plan the experimental part of this work. Keep it separate from the routine readiness evidence in ALZRO&apos;s <Link href="/blog/halogen-moisture-analyzer-routine-verification" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">risk-based verification plan</Link>: both matter, but they answer different questions.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Do not turn a borderline result into an undocumented pass</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        A numerical result close to a limit needs a documented decision rule before it is interpreted. Eurachem&apos;s <SourceLink href="https://www.eurachem.org/index.php/publications/guides/uncertcompliance">2021 compliance guide</SourceLink> explains that a conformity decision should bring together the specification, measurement uncertainty, and a rule describing how uncertainty is used for acceptance or rejection. It also notes that sampling contributions may matter when a decision applies to a lot or batch. The customer, regulator, named standard, or quality system may specify the rule; do not invent a guard band, confidence level, or retest rule after seeing a borderline result.
+      </p>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Report enough context for the recipient to understand what the uncertainty attaches to: the result and units or basis, controlled method revision, sample or batch identity, uncertainty expression and coverage factor when used, applicable range, date or data set, and the decision rule for a conformity statement. NIST&apos;s <SourceLink href="https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-7-reporting-uncertainty">reporting guidance</SourceLink> similarly calls for the uncertainty value, coverage information where relevant, and a description of significant components and evaluation methods. Use the reporting format required by the governing method or customer agreement.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Connect laboratory uncertainty to online measurement responsibly</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        A halogen analyzer can provide a practical sample-based loss-on-drying comparator for an online NIR or microwave system, but it does not represent a moving process by itself. Pair the process point, increments, sampling time, transport delay, online averaging window, laboratory handling, and reported basis before using laboratory results for calibration or verification. The <Link href="/blog/online-moisture-analyzer-reference-sampling-plan" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">online reference-sampling plan</Link> explains that connection; the <Link href="/resources/online-vs-halogen-moisture-analyzer" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">online-versus-halogen selection guide</Link> explains why the two measurements have complementary rather than interchangeable roles.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Recommendation</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Start with the decision that the result must support, then build an uncertainty estimate from evidence that represents the actual material, sampling target, method, and range. Keep the result named as loss on drying unless an appropriate water-specific method supports a different claim. For a new laboratory method or a laboratory-to-online workflow, <Link href="/contact?type=recommendation" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">request a sample and method evaluation</Link> with the material, current procedure, specification wording, expected range, and intended decision.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Sources</h2>
+      <ul className="mb-8 list-disc space-y-3 pl-6 text-sm leading-relaxed text-primary/80 marker:text-accent">
+        <li><SourceLink href="https://physics.nist.gov/cuu/pdf/tn1297.pdf">NIST Technical Note 1297, Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results</SourceLink>. Definitions, Type A and Type B evaluations, combination, expansion, and reporting of uncertainty.</li>
+        <li><SourceLink href="https://www.eurachem.org/index.php/publications/guides/quam">Eurachem/CITAC, Quantifying Uncertainty in Analytical Measurement, third edition</SourceLink>. A practical analytical-chemistry framework for specifying the measurand, identifying sources, quantifying contributions, and reporting uncertainty.</li>
+        <li><SourceLink href="https://www.eurachem.org/index.php/publications/guides/musamp">Eurachem, Measurement Uncertainty Arising from Sampling, second edition</SourceLink>. Explains when sampling and physical preparation contribute to the uncertainty of a result defined for a sampling target.</li>
+        <li><SourceLink href="https://www.eurachem.org/index.php/publications/guides/uncertcompliance">Eurachem/CITAC, Use of Uncertainty Information in Compliance Assessment, second edition</SourceLink>. Guidance on documented decision rules, uncertainty, and conformity assessment against stated limits.</li>
+        <li><SourceLink href="https://doi.usp.org/USPNF/USPNF_M99510_02_01.html">USP &lt;731&gt;, Loss on Drying</SourceLink>. Defines loss on drying as volatile matter driven off under specified conditions and distinguishes it from water determination where applicable.</li>
+      </ul>
+    </>
+  );
+}
+
 function HalogenCleaningMaintenanceArticle() {
   return (
     <>
@@ -3600,6 +3686,7 @@ export default async function BlogPostPage({ params }: Props) {
   const isHalogenSamplePreparationArticle = slug === "halogen-moisture-analyzer-sample-preparation";
   const isHalogenCleaningMaintenanceArticle = slug === "halogen-moisture-analyzer-cleaning-maintenance";
   const isHalogenDataIntegrityArticle = slug === "halogen-moisture-analyzer-data-integrity-records";
+  const isHalogenMeasurementUncertaintyArticle = slug === "halogen-moisture-analyzer-measurement-uncertainty";
   const isHalogenRoutineVerificationArticle = slug === "halogen-moisture-analyzer-routine-verification";
   const isHalogenVsKarlFischerArticle = slug === "halogen-moisture-analyzer-vs-karl-fischer";
   const isHalogenVsOvenDryingArticle = slug === "halogen-moisture-analyzer-vs-oven-drying";
@@ -3679,6 +3766,8 @@ export default async function BlogPostPage({ params }: Props) {
             <HalogenCleaningMaintenanceArticle />
           ) : isHalogenDataIntegrityArticle ? (
             <HalogenDataIntegrityArticle />
+          ) : isHalogenMeasurementUncertaintyArticle ? (
+            <HalogenMeasurementUncertaintyArticle />
           ) : slug === "halogen-moisture-analyzer-routine-verification" ? (
             <HalogenRoutineVerificationArticle />
           ) : slug === "halogen-moisture-analyzer-method-development-validation" ? (
