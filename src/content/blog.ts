@@ -13,6 +13,28 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "plastic-resin-moisture-testing-halogen-vs-water-methods",
+    title: "Plastic Resin Moisture Testing: When to Use Halogen Loss on Drying or a Water Method",
+    excerpt:
+      "Processors, laboratory teams, and quality managers should select a plastic-resin moisture test from the decision and the named material requirement: use a water-specific method when the specification calls for water content or the resin may release other volatiles, and use a halogen analyzer only when a material-specific loss-on-drying procedure has been shown fit for the intended control decision. This guide covers powders, granules, and finished plastic articles before drying, extrusion, molding, or release. The main limitation is that no generic temperature, test portion, or correlation proves suitability across resins, additives, regrind, or moisture ranges; a halogen result is thermal mass loss under stated conditions, not automatically water content.",
+    metaDescription:
+      "Choose a plastic resin moisture test: compare halogen loss on drying with water-specific methods, sampling controls, volatile-interference risks, and validation steps.",
+    content: "technical guide",
+    category: "Laboratory Method Selection Guide",
+    author: "Application Engineering Team",
+    publishedAt: "2026-12-03",
+    readTime: "9 min",
+    tags: [
+      "plastic resin moisture testing",
+      "plastic pellet water content",
+      "halogen moisture analyzer plastics",
+      "loss on drying plastic resin",
+      "Karl Fischer plastic moisture",
+      "polymer drying quality control",
+      "resin moisture method validation",
+    ],
+  },
+  {
     slug: "halogen-moisture-analyzer-measurement-uncertainty",
     title: "Halogen Moisture Analyzer Measurement Uncertainty: Make Better Loss-on-Drying Decisions",
     excerpt:

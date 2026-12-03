@@ -97,6 +97,73 @@ function SourceLink({ href, children }: { href: string; children: ReactNode }) {
   );
 }
 
+function PlasticResinMoistureTestingArticle() {
+  return (
+    <>
+      <h2 className="mb-4 text-2xl font-bold text-primary">Start with the property the specification actually requires</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        A resin-processing problem can be described as “moisture,” but the required result may be either water content or a defined thermal mass loss. That distinction matters before choosing an instrument. <SourceLink href="https://www.iso.org/standard/73834.html?browse=tc">ISO 15512:2019</SourceLink> specifies alternative methods for determining water in plastics in powder, granule, and finished-article forms. In contrast, <SourceLink href="https://doi.usp.org/USPNF/USPNF_M99510_02_01.html">USP &lt;731&gt; Loss on Drying</SourceLink> defines loss on drying as volatile matter driven off under specified conditions. Use the customer specification, material standard, or approved internal procedure to decide which property governs; do not relabel a loss-on-drying result as water content without supporting evidence.
+      </p>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        The method choice is especially important for resins that may contain residual monomers, plasticizers, solvents, degradation products, or other volatile components. Heating can remove some of those materials together with water, while water-specific methods can have their own compatibility and interference limits. ASTM&apos;s <SourceLink href="https://store.astm.org/d6869-25.html">D6869 standard for Karl Fischer determination in plastics</SourceLink> notes that volatile components such as residual monomers and plasticizers can interfere with the iodine/water reaction. The practical conclusion is not that one method is universally better: it is that the material, method conditions, and intended decision must be evaluated together.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Match the laboratory method to the operating decision</h2>
+      <div className="mb-8 overflow-x-auto rounded-sm border border-border">
+        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+          <thead className="bg-primary text-white">
+            <tr><th className="px-4 py-3 font-semibold">Method role</th><th className="px-4 py-3 font-semibold">What the result can support</th><th className="px-4 py-3 font-semibold">Decision limits to control</th></tr>
+          </thead>
+          <tbody className="text-primary/80">
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Halogen loss on drying</th><td className="border-t border-border px-4 py-4">Rapid, sample-based routine control when a documented programme has been demonstrated to support the resin-specific decision.</td><td className="border-t border-border px-4 py-4">Reports mass lost under heating. Treat it as loss on drying unless comparison evidence supports a more specific use.</td></tr>
+            <tr className="bg-surface"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Water-specific laboratory method</th><td className="border-t border-border px-4 py-4">Specifications, release criteria, or investigations that explicitly require water content and name or justify a compatible method.</td><td className="border-t border-border px-4 py-4">Select the applicable standard method and assess sample form, volatile interference, extraction or vaporization conditions, and the expected range.</td></tr>
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Online process measurement</th><td className="border-t border-border px-4 py-4">Continuous drying, transfer, or process-trend control where a live signal is needed before material reaches the laboratory.</td><td className="border-t border-border px-4 py-4">It observes material at the installed point and requires representative, time-aligned laboratory references for calibration and verification.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        An <Link href="/products/halogen-moisture-analyzer-al-1201" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">ALZRO halogen moisture analyzer</Link> can be a useful rapid comparator for an approved resin procedure, but it does not turn every thermal mass loss into water content. Where operators need a continuous drying or conveying signal, an <Link href="/products/online-nir-moisture-analyzer" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">online NIR measurement system</Link> has a different role: it follows the presented process material, while the laboratory method characterizes a collected test portion.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Control the sample path before comparing instruments</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Resin granules and powders can change before the test begins. Define the lot, hopper, dryer outlet, transfer point, or finished package that the result represents; then define the collection window, container, closure, hold time, reduction or homogenization step, and test portion. Eurachem&apos;s <SourceLink href="https://eurachem.org/images/stories/Guides/pdf/VaMPIS_2024_EN_v1.pdf">2024 guidance on validation including sampling</SourceLink> treats sampling, preservation, physical preparation, and analysis as one measurement procedure because each can affect the final decision. A clean analyzer and repeatable pan loading cannot correct a sample that gained or lost water in handling.
+      </p>
+      <ul className="mb-6 list-disc space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:text-accent">
+        <li>Record the resin identity, grade, lot, additives or regrind status, and the process point represented.</li>
+        <li>Use a container and closure suited to the material&apos;s handling risk, and record the maximum permitted time before preparation and testing.</li>
+        <li>Prepare independent portions from representative material; do not create apparent precision by repeatedly loading one already-conditioned portion.</li>
+        <li>Keep the reporting basis, result units, method version, and acceptance decision with the raw test record.</li>
+      </ul>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Prove a halogen programme before using it for a resin decision</h2>
+      <ol className="mb-6 list-decimal space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:font-semibold marker:text-accent">
+        <li><strong>Define the intended use.</strong> State whether the result supports dryer adjustment, incoming inspection, release, troubleshooting, or a reference value for an online model. Retain any customer or standard method that is named for that decision.</li>
+        <li><strong>Challenge the real material range.</strong> Include representative resin grades, lots, moisture conditions, and relevant formulation changes instead of validating only convenient, uniform pellets.</li>
+        <li><strong>Compare independently prepared portions.</strong> Run the proposed halogen programme alongside the approved comparator method, with the same controlled sampling and preservation plan.</li>
+        <li><strong>Evaluate both agreement and variability.</strong> A close average does not prove that individual portions are repeatable enough for the specification or control action. Establish acceptance and investigation rules before reviewing results.</li>
+        <li><strong>Set re-evaluation triggers.</strong> Review the method after material, additive, regrind, drying, sampling, or specification changes that could alter the relationship between thermal mass loss and the required property.</li>
+      </ol>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        ISO 15512 describes several water-determination approaches rather than one universal plastic test, and its method applicability depends on the sample and potential volatile effects. That is a useful warning against copying a temperature or endpoint from a different polymer. For halogen method development, use ALZRO&apos;s <Link href="/blog/halogen-moisture-analyzer-method-development-validation" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">material-specific validation workflow</Link>; for a decision between continuous process data and sample testing, read the <Link href="/resources/online-vs-halogen-moisture-analyzer" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">online-versus-halogen comparison</Link>.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Recommendation</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        For a plastic-resin moisture decision, start with the exact required property and method—not with a preferred instrument. Use a water-specific method when the specification requires water or the resin&apos;s volatile behavior makes loss on drying ambiguous. Use a halogen analyzer when representative comparison data show that the defined programme is fit for the practical decision, and retain the result&apos;s loss-on-drying identity. If a process needs both immediate control and defensible laboratory checks, connect the online signal to a controlled reference-sampling plan. <Link href="/contact?type=recommendation" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">Request a sample and method evaluation</Link> with the resin grade, specification wording, expected range, present test method, and proposed process point.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Sources</h2>
+      <ul className="mb-8 list-disc space-y-3 pl-6 text-sm leading-relaxed text-primary/80 marker:text-accent">
+        <li><SourceLink href="https://www.iso.org/standard/73834.html?browse=tc">ISO 15512:2019, Plastics — Determination of water content</SourceLink>. Scope, sample forms, alternative water-determination methods, and volatile-compound limitations.</li>
+        <li><SourceLink href="https://store.astm.org/d6869-25.html">ASTM D6869-25, Coulometric and Volumetric Determination of Moisture in Plastics Using the Karl Fischer Reaction</SourceLink>. Water-specific plastics testing and volatile-interference context.</li>
+        <li><SourceLink href="https://doi.usp.org/USPNF/USPNF_M99510_02_01.html">USP–NF &lt;731&gt;, Loss on Drying</SourceLink>. General definition of thermal loss on drying as volatile matter driven off under specified conditions.</li>
+        <li><SourceLink href="https://eurachem.org/images/stories/Guides/pdf/VaMPIS_2024_EN_v1.pdf">Eurachem/CITAC, Validation of Measurement Procedures that Include Sampling (2024)</SourceLink>. Integrated treatment of sampling, preservation, preparation, analysis, uncertainty, and fitness for purpose.</li>
+      </ul>
+    </>
+  );
+}
+
 function HalogenMethodTransferArticle() {
   return (
     <>
@@ -3687,6 +3754,7 @@ export default async function BlogPostPage({ params }: Props) {
   const isHalogenCleaningMaintenanceArticle = slug === "halogen-moisture-analyzer-cleaning-maintenance";
   const isHalogenDataIntegrityArticle = slug === "halogen-moisture-analyzer-data-integrity-records";
   const isHalogenMeasurementUncertaintyArticle = slug === "halogen-moisture-analyzer-measurement-uncertainty";
+  const isPlasticResinMoistureTestingArticle = slug === "plastic-resin-moisture-testing-halogen-vs-water-methods";
   const isHalogenRoutineVerificationArticle = slug === "halogen-moisture-analyzer-routine-verification";
   const isHalogenVsKarlFischerArticle = slug === "halogen-moisture-analyzer-vs-karl-fischer";
   const isHalogenVsOvenDryingArticle = slug === "halogen-moisture-analyzer-vs-oven-drying";
@@ -3768,6 +3836,8 @@ export default async function BlogPostPage({ params }: Props) {
             <HalogenDataIntegrityArticle />
           ) : isHalogenMeasurementUncertaintyArticle ? (
             <HalogenMeasurementUncertaintyArticle />
+          ) : isPlasticResinMoistureTestingArticle ? (
+            <PlasticResinMoistureTestingArticle />
           ) : slug === "halogen-moisture-analyzer-routine-verification" ? (
             <HalogenRoutineVerificationArticle />
           ) : slug === "halogen-moisture-analyzer-method-development-validation" ? (
