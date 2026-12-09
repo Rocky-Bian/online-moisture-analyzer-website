@@ -3739,6 +3739,78 @@ function HalogenVsKarlFischerArticle() {
   );
 }
 
+function HalogenAnalyzerLaboratoryLocationArticle() {
+  return (
+    <>
+      <h2 className="mb-4 text-2xl font-bold text-primary">Choose the location before treating the result as a method result</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        A halogen moisture analyzer is both a balance and a heated drying system, so its bench location is part of the conditions behind every loss-on-drying result. NIST&apos;s <SourceLink href="https://www.nist.gov/system/files/documents/2019/05/14/gmp-10-weighing-operation-factors-20190506.pdf">Good Measurement Practice for weighing operations</SourceLink> identifies air currents, thermal equilibrium, balance drift, static effects, and operator technique as potential sources of mass-measurement error. That does not mean every laboratory needs a national-metrology environment. It means the location, method risk, and expected measurement performance need to be considered together instead of assuming that a powered-on analyzer is unaffected by its surroundings.
+      </p>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Start with the instructions for the analyzer actually in use. For example, Mettler Toledo&apos;s current HX204 manual specifies an indoor, firm, horizontal location, avoidance of strong drafts, direct sunlight, excessive temperature fluctuation, dust, and vibration, plus adequate clearance for warm air. <SourceLink href="https://www.mt.com/dam/MT-TW/PDFs/HX204_RM_en_30019565J.pdf#page=15">Read the installation guidance</SourceLink> as a model-specific example, not as a substitute for ALZRO&apos;s manual, local safety rules, or the approved laboratory procedure.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Separate the location risks that affect a heated weighing test</h2>
+      <div className="mb-8 overflow-x-auto rounded-sm border border-border">
+        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+          <thead className="bg-primary text-white">
+            <tr><th className="px-4 py-3 font-semibold">Location condition</th><th className="px-4 py-3 font-semibold">Why it can matter</th><th className="px-4 py-3 font-semibold">Practical control</th></tr>
+          </thead>
+          <tbody className="text-primary/80">
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Air movement</th><td className="border-t border-border px-4 py-4">Drafts can disturb a small mass indication and can change sample cooling or heating conditions. Doors, open windows, fans, and HVAC outlets are common sources.</td><td className="border-t border-border px-4 py-4">Use a sheltered bench position; keep the draft shield correctly fitted where the instrument requires one; investigate repeatable reading movement before testing product.</td></tr>
+            <tr className="bg-surface"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Vibration and unstable support</th><td className="border-t border-border px-4 py-4">Foot traffic, nearby rotating equipment, moving carts, or a flexible bench can add noise to the weighing process.</td><td className="border-t border-border px-4 py-4">Choose a firm, level support and observe the instrument at rest and during normal nearby activity. Relocate or correct the source when the approved check indicates a problem.</td></tr>
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Changing heat, sun, or cold air</th><td className="border-t border-border px-4 py-4">Temperature differences can create convection and drift; the heating unit also needs room to dissipate heat.</td><td className="border-t border-border px-4 py-4">Avoid direct sun, heaters, and supply vents. Allow the instrument, pans, check weights, and samples to equilibrate as the approved procedure requires.</td></tr>
+            <tr className="bg-surface"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Humidity, dust, and contamination</th><td className="border-t border-border px-4 py-4">Humidity and static conditions can affect weighing behavior, while dust and residue can change the test area and create maintenance risk.</td><td className="border-t border-border px-4 py-4">Use the manufacturer&apos;s operating range, keep the location clean, and distinguish a site-control issue from a material-specific sampling or method issue.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        NIST notes that the significance of these influences depends on the balance, environment, and accuracy required. Its guidance also explains why temperature differences between an object, the balance, and the surrounding air can generate convection currents and erroneous mass readings. Use that principle to control meaningful changes in an ordinary quality-control laboratory; do not copy NIST&apos;s high-precision mass-calibration limits into a halogen method without a risk-based justification.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Run a bench survey before installation or relocation</h2>
+      <ol className="mb-6 list-decimal space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:font-semibold marker:text-accent">
+        <li><strong>Map disturbance sources:</strong> identify doors, windows, HVAC outlets, fans, sunlight paths, hot equipment, washdown, dust-producing work, traffic, and nearby motors or presses. Observe the area during the operating periods that matter, not only when the room is quiet.</li>
+        <li><strong>Confirm the support:</strong> select a stable, horizontal bench with enough space to open the lid, load a pan safely, and let heat dissipate. Level the analyzer using its own indicator and feet according to its instructions.</li>
+        <li><strong>Check utilities and safety:</strong> retain access to the power connection, respect clearance from heat-sensitive materials, and do not place a heated analyzer in an unsuitable or hazardous environment. Sample hazards require a separate suitability assessment.</li>
+        <li><strong>Stabilize before comparison work:</strong> allow the installed instrument and relevant accessories to reach the conditions required by the manufacturer and procedure. Avoid moving a warm sample, a cold pan, or a check weight straight into a sensitive measurement.</li>
+        <li><strong>Document the baseline:</strong> record the bench, instrument ID, level status, environmental controls, and the approved checks used after installation or relocation. Treat this as a change-controlled condition, not informal setup knowledge.</li>
+      </ol>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        The <Link href="/products/halogen-moisture-analyzer-al-1201" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">ALZRO AL-1201 halogen moisture analyzer</Link> supports rapid sample-based loss-on-drying work, but the analyzer should be installed and operated only within its documented conditions. A good laboratory location improves control of the measurement conditions; it does not by itself establish the correct temperature, endpoint, sample mass, or result basis for a material.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Verify the installed system instead of relying on the room description</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        A location checklist is a prevention tool, not proof that the system is fit for use. After installation, relocation, a significant HVAC change, nearby construction, or a persistent result complaint, follow the laboratory&apos;s approved verification plan. This should distinguish the balance, heater, and whole-instrument checks, because a passing check in one area does not establish every other condition. ALZRO&apos;s <Link href="/blog/halogen-moisture-analyzer-routine-verification" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">risk-based routine-verification guide</Link> explains those separate assurance layers.
+      </p>
+      <ul className="mb-6 list-disc space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:text-accent">
+        <li><strong>Do not troubleshoot by moving settings first:</strong> if readings become unstable after a room change, protect affected decisions and inspect drafts, vibration, leveling, temperature stability, contamination, and instrument status before changing a validated thermal program.</li>
+        <li><strong>Keep an installed-location record:</strong> link the post-installation check result to the instrument, date, procedure, test material or weight, acceptance rule, reviewer, and corrective action where needed.</li>
+        <li><strong>Keep method and instrument evidence separate:</strong> a location or instrument check cannot prove the test portion represented the lot, that the mass loss was only water, or that a method remains suitable after the product changes.</li>
+      </ul>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Connect the laboratory result to online data without confusing their roles</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        A stable laboratory setup matters when loss-on-drying results will be used to develop, check, or investigate an online NIR or microwave trend. But it is only one part of the comparison. The laboratory method characterizes a collected portion; the online system observes moving material at its installed process point. Define the sample point, increments, sealing, timing, transport delay, laboratory preparation, and comparison window before treating a difference as a sensor error. See the <Link href="/resources/online-vs-halogen-moisture-analyzer" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">online-versus-halogen selection guide</Link> and the <Link href="/blog/online-moisture-analyzer-reference-sampling-plan" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">online reference-sampling plan</Link> for that workflow.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Recommendation</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Place the analyzer on a firm, level, clean indoor bench with controlled airflow and temperature, practical clearance, and no meaningful vibration source. Then verify the installed system with the approved procedure and revisit that evidence after a material location change or abnormal result. For a sample-testing or online-reference workflow, <Link href="/contact?type=recommendation" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">request a sample and method evaluation</Link> with the material, current procedure, laboratory conditions, expected range, and decision the result must support.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Sources</h2>
+      <ul className="mb-8 list-disc space-y-3 pl-6 text-sm leading-relaxed text-primary/80 marker:text-accent">
+        <li><SourceLink href="https://www.nist.gov/system/files/documents/2019/05/14/gmp-10-weighing-operation-factors-20190506.pdf">NIST GMP 10, Understanding Factors Affecting Weighing Operations</SourceLink>. Environmental, thermal-equilibrium, static, air-current, and balance-drift considerations for mass measurements.</li>
+        <li><SourceLink href="https://www.nist.gov/system/files/documents/2017/04/28/NISTIR6919.pdf">NISTIR 6919, Balance Calibrations in a Laboratory Environment</SourceLink>. Guidance on levelness, drafts, thermal equilibrium, and minimizing vibration during daily use and calibration.</li>
+        <li><SourceLink href="https://www.mt.com/dam/MT-TW/PDFs/HX204_RM_en_30019565J.pdf#page=15">Mettler Toledo HX204 Reference Manual</SourceLink>. Current, model-specific example of moisture-analyzer siting, clearance, level, and environmental-condition guidance; use the relevant analyzer manual for final requirements.</li>
+        <li><SourceLink href="https://www.nist.gov/news-events/news/2024/06/considerations-class-ii-scale-applications">NIST, Considerations for Class II Scale Applications</SourceLink>. Explains why air movement, vibration, nearby moving equipment, and support structure can affect scale accuracy.</li>
+      </ul>
+    </>
+  );
+}
+
 export default async function BlogPostPage({ params }: Props) {
   const { slug } = await params;
   const post = getBlogPost(slug);
@@ -3754,6 +3826,7 @@ export default async function BlogPostPage({ params }: Props) {
   const isHalogenCleaningMaintenanceArticle = slug === "halogen-moisture-analyzer-cleaning-maintenance";
   const isHalogenDataIntegrityArticle = slug === "halogen-moisture-analyzer-data-integrity-records";
   const isHalogenMeasurementUncertaintyArticle = slug === "halogen-moisture-analyzer-measurement-uncertainty";
+  const isHalogenLaboratoryLocationArticle = slug === "halogen-moisture-analyzer-laboratory-location";
   const isPlasticResinMoistureTestingArticle = slug === "plastic-resin-moisture-testing-halogen-vs-water-methods";
   const isHalogenRoutineVerificationArticle = slug === "halogen-moisture-analyzer-routine-verification";
   const isHalogenVsKarlFischerArticle = slug === "halogen-moisture-analyzer-vs-karl-fischer";
@@ -3836,6 +3909,8 @@ export default async function BlogPostPage({ params }: Props) {
             <HalogenDataIntegrityArticle />
           ) : isHalogenMeasurementUncertaintyArticle ? (
             <HalogenMeasurementUncertaintyArticle />
+          ) : isHalogenLaboratoryLocationArticle ? (
+            <HalogenAnalyzerLaboratoryLocationArticle />
           ) : isPlasticResinMoistureTestingArticle ? (
             <PlasticResinMoistureTestingArticle />
           ) : slug === "halogen-moisture-analyzer-routine-verification" ? (
@@ -3936,7 +4011,7 @@ export default async function BlogPostPage({ params }: Props) {
             ? "Need a Measurement Plan Review?"
             : isWetBasisDryBasisArticle
               ? "Need a Measurement-Basis Review?"
-            : isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenCleaningMaintenanceArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle
+            : isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenCleaningMaintenanceArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle || isHalogenLaboratoryLocationArticle
               ? "Need a Method Evaluation?"
               : "Need Help with Your Application?"
         }
@@ -3945,7 +4020,7 @@ export default async function BlogPostPage({ params }: Props) {
             ? "Share the material, current comparator method, moisture range, and quality decision. We can help assess a suitable sampling and measurement workflow."
             : isWetBasisDryBasisArticle
               ? "Share the material, specification wording, current method, reporting basis, and intended decision. We can help assess a suitable workflow."
-            : isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenCleaningMaintenanceArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle
+            : isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenCleaningMaintenanceArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle || isHalogenLaboratoryLocationArticle
               ? "Share the material, current comparator method, moisture range, and quality decision. We can help assess a suitable sample-testing workflow."
               : "Share your material, measurement point, and moisture target, and we can help you judge whether online measurement is a good fit."
         }
@@ -3954,12 +4029,12 @@ export default async function BlogPostPage({ params }: Props) {
             ? "Request Measurement Review"
             : isWetBasisDryBasisArticle
               ? "Request Basis Review"
-            : isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenCleaningMaintenanceArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle
+            : isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenCleaningMaintenanceArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle || isHalogenLaboratoryLocationArticle
               ? "Request Method Evaluation"
               : "Talk to Engineer"
         }
         primaryHref={
-          isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenCleaningMaintenanceArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle || isOnlineReferenceSamplingArticle || isWetBasisDryBasisArticle
+          isHalogenMethodArticle || isHalogenMethodTransferArticle || isHalogenSamplePreparationArticle || isHalogenCleaningMaintenanceArticle || isHalogenRoutineVerificationArticle || isHalogenVsKarlFischerArticle || isHalogenVsOvenDryingArticle || isHalogenTroubleshootingArticle || isHalogenLaboratoryLocationArticle || isOnlineReferenceSamplingArticle || isWetBasisDryBasisArticle
             ? "/contact?type=recommendation"
             : "/contact?type=engineer"
         }

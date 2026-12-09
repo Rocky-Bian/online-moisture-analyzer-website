@@ -13,6 +13,28 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "halogen-moisture-analyzer-laboratory-location",
+    title: "Halogen Moisture Analyzer Location: Control Drafts, Vibration, Heat and Humidity",
+    excerpt:
+      "Laboratory managers and analysts should choose a halogen moisture analyzer location as part of the measurement method: use a firm, level indoor bench away from drafts, direct sun, vibration, heat sources, and rapid environmental changes; then confirm performance in the installed location before relying on results. This guide is for sample-based loss-on-drying work in quality control, method development, and online-reference testing. The main limitation is that a good location protects the weighing and heating conditions but cannot make a poor sample representative, make loss on drying water-specific, or replace the analyzer manufacturer’s instructions and the laboratory’s approved verification plan.",
+    metaDescription:
+      "Choose a halogen moisture analyzer location: control drafts, vibration, heat, humidity, clearance, leveling, and installed-performance checks.",
+    content: "technical guide",
+    category: "Laboratory Setup Guide",
+    author: "Application Engineering Team",
+    publishedAt: "2026-12-09",
+    readTime: "8 min",
+    tags: [
+      "halogen moisture analyzer location",
+      "moisture analyzer installation",
+      "laboratory balance drafts vibration",
+      "moisture analyzer environmental conditions",
+      "halogen analyzer leveling",
+      "loss on drying laboratory setup",
+      "moisture analyzer verification",
+    ],
+  },
+  {
     slug: "plastic-resin-moisture-testing-halogen-vs-water-methods",
     title: "Plastic Resin Moisture Testing: When to Use Halogen Loss on Drying or a Water Method",
     excerpt:
