@@ -13,6 +13,28 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "halogen-moisture-analyzer-sample-pans-loading",
+    title: "Halogen Moisture Analyzer Sample Pans: Choose, Load, and Control Them",
+    excerpt:
+      "Laboratory analysts and quality teams should treat the sample pan and loading pattern as controlled parts of a halogen loss-on-drying method: use the pan, liner, filter, tare sequence, portion mass, and distribution that have been shown suitable for the actual material, then load each test consistently. A thin, even layer can improve heat exposure, while filters can help certain liquid, melting, fatty, or skin-forming samples—but neither is a universal fix. The main limitation is that pan choice and neat loading cannot make a non-representative portion representative, prevent every volatile from being lost, or prove that a loss-on-drying result is water content.",
+    metaDescription:
+      "Choose and load halogen moisture analyzer sample pans: disposable versus reusable pans, filters, tare control, even distribution, and method verification.",
+    content: "technical guide",
+    category: "Laboratory Method Guide",
+    author: "Application Engineering Team",
+    publishedAt: "2026-12-12",
+    readTime: "8 min",
+    tags: [
+      "halogen moisture analyzer sample pan",
+      "moisture analyzer sample loading",
+      "loss on drying sample distribution",
+      "moisture analyzer glass fiber filter",
+      "halogen analyzer tare procedure",
+      "loss on drying test portion",
+      "moisture analyzer method verification",
+    ],
+  },
+  {
     slug: "halogen-moisture-analyzer-laboratory-location",
     title: "Halogen Moisture Analyzer Location: Control Drafts, Vibration, Heat and Humidity",
     excerpt:

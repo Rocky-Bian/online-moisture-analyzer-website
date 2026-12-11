@@ -3811,6 +3811,85 @@ function HalogenAnalyzerLaboratoryLocationArticle() {
   );
 }
 
+function HalogenSamplePansAndLoadingArticle() {
+  return (
+    <>
+      <h2 className="mb-4 text-2xl font-bold text-primary">The pan is part of the method, not a neutral container</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        A halogen analyzer reports the mass lost from the prepared test portion under the selected heating programme. ASTM <SourceLink href="https://store.astm.org/e1868-26.html">E1868</SourceLink> describes thermogravimetric loss on drying as mass driven off under specified temperature and time conditions, and explicitly says the method does not identify that lost material. The pan, any filter or liner, the tare sequence, the sample mass, and how the sample is spread can all affect the thermal exposure and the starting mass. Control them in the approved procedure rather than treating them as operator preference.
+      </p>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Use the analyzer manufacturer&apos;s approved pan geometry and accessories first. Then demonstrate that the chosen arrangement supports the material-specific result and decision. The ALZRO AL-1201 product specification identifies a 90 mm stainless-steel pan, but it does not establish a universal portion mass, filter choice, or loading pattern. Those settings need evidence for the actual product, reporting basis, heating programme, and endpoint.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Choose accessories by sample behaviour, then verify the method</h2>
+      <div className="mb-8 overflow-x-auto rounded-sm border border-border">
+        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+          <thead className="bg-primary text-white">
+            <tr><th className="px-4 py-3 font-semibold">Loading arrangement</th><th className="px-4 py-3 font-semibold">When it can be considered</th><th className="px-4 py-3 font-semibold">What must still be demonstrated</th></tr>
+          </thead>
+          <tbody className="text-primary/80">
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Approved disposable pan</th><td className="border-t border-border px-4 py-4">Routine solids, granules, powders, or other material that can be spread without an accessory.</td><td className="border-t border-border px-4 py-4">Correct pan size and tare, representative portioning, even coverage, repeatability, and suitability of the thermal programme.</td></tr>
+            <tr className="bg-surface"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Reusable pan</th><td className="border-t border-border px-4 py-4">Only where the instrument documentation and controlled procedure allow it, and cleaning and inspection are adequately controlled.</td><td className="border-t border-border px-4 py-4">No residue, cleaning-agent effect, damage, changed buoyancy behaviour, or carryover that compromises the stated method.</td></tr>
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Glass-fiber filter or liner</th><td className="border-t border-border px-4 py-4">Liquid, pasty, melting, fatty, reflective, or skin-forming material when a compatible approved method calls for it.</td><td className="border-t border-border px-4 py-4">The filter count, tare procedure, interaction with the material, drying curve, endpoint, and comparator or precision evidence.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        The distinction is practical, not cosmetic. Sartorius&apos;s MA160 instructions call for the model&apos;s disposable pans and warn that reused pans can retain sample or cleaning-agent residues; they also describe glass-fiber filters as a way to distribute suitable liquid, pasty, melting, fatty, or skin-forming samples. <SourceLink href="https://shop.sartorius.com/medias/Sartorius-Moisture-Analyzer.pdf?context=bWFzdGVyfGRvY3VtZW50c3w4NDA3Njc2fGFwcGxpY2F0aW9uL3BkZnxhREUxTDJneU5DODVOakl5TWpVME1UVTNPRFUwfGQyZmY3Zjk2NTRkYjY3NTU1ZjQ2NTEwMjg2NDE1YmNiMWY2NzAwMWFjOThhNDQzZjJiOWUzNGYzNGMxYjVhMjY">That model-specific guidance</SourceLink> is evidence for the general risk, not a substitute for the ALZRO instrument manual or a validated local method.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Control portion mass and layer geometry together</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        More material is not automatically a better test portion. A very small portion may fail to represent a heterogeneous material, while a deep or uneven layer can heat and dry differently from a thin, even layer. A METTLER TOLEDO moisture-analyzer manual describes this trade-off: excessive mass extends drying, whereas too little mass can be unrepresentative; it recommends even coverage of the pan and treats its stated 3–5 g quantity as practical model guidance. <SourceLink href="https://www.mt.com/dam/P5/labtec/05_Moisture_Analyzer/02_Advanced_Line/03_Documents/03_Operating_Instructions/MJ33-BA-en.pdf">Read the MJ33 instructions</SourceLink> as an example, not as a transferable setting for every analyzer or material.
+      </p>
+      <ul className="mb-6 list-disc space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:text-accent">
+        <li><strong>Portion representativeness:</strong> define how the laboratory portion is selected or reduced from the batch, lot, or process sample before deciding its pan mass.</li>
+        <li><strong>Mass target or range:</strong> state the allowed initial mass, including whether the analyzer should warn or block a run outside that range.</li>
+        <li><strong>Distribution:</strong> spread suitable material to the documented coverage and depth without losing fines, segregating particles, or compressing a sample that should remain loose.</li>
+        <li><strong>Material changes:</strong> reassess the loading method after a change in grade, particle size, viscosity, fat level, formulation, or expected moisture range.</li>
+      </ul>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Do not use a filter to hide an unsuitable method. A filter can improve distribution or prevent a suitable sample from beading or forming a surface skin, but it can also change the tare and heat transfer. Record its exact type, count, conditioning if any, and tare sequence. For volatile, flammable, reactive, toxic, or dust-forming samples, stop before loading and apply the material and instrument safety review in ALZRO&apos;s <Link href="/blog/halogen-moisture-analyzer-safety-volatile-samples" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">heated-sample safety guide</Link>.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Use a repeatable loading sequence</h2>
+      <ol className="mb-6 list-decimal space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:font-semibold marker:text-accent">
+        <li><strong>Confirm the controlled method:</strong> verify the material, method revision, pan and accessory type, loading mass target, programme, endpoint, reporting basis, and any required safety controls.</li>
+        <li><strong>Prepare one representative test portion:</strong> follow the defined sampling, sealing, mixing, reduction, and hold-time controls. Do not leave hygroscopic or volatile material exposed while preparing other tests.</li>
+        <li><strong>Place and tare the complete assembly:</strong> use the exact pan, filter, or liner combination specified by the method. Let the analyzer complete the approved tare step before adding sample.</li>
+        <li><strong>Load gently and distribute consistently:</strong> add material without scattering or spilling it into the chamber, then spread it as the approved method describes. Keep the lid open only as long as necessary.</li>
+        <li><strong>Check the starting mass and start promptly:</strong> investigate an out-of-range mass rather than silently continuing. Close the hood and begin the run without avoidable delay.</li>
+        <li><strong>Record exceptions:</strong> retain the initial mass, accessory use, observed behaviour such as melting, spatter, or crusting, and any repeat or deviation according to the quality procedure.</li>
+      </ol>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        The sample itself can change during the weigh-and-start interval. NIST&apos;s analytical-balance guidance discusses strategies to minimize evaporation and other sample losses during mass determination. <SourceLink href="https://www.nist.gov/publications/use-analytical-balances">Its balance-use reference</SourceLink> supports controlling this interval, but it does not prescribe a universal maximum time for every moisture sample. Set that time from material evidence and verify it where the decision risk warrants.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Verify the loading method separately from the analyzer checks</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        A passed mass or heater check supports the instrument condition; it does not prove that a particular pan arrangement, filter, or portion mass is suitable for the material. Establish the loading procedure with independently prepared portions across the intended operating range. Review repeatability, drying curves, visible residue or crusting, run time, and—when the decision needs it—comparison to the applicable approved method. Keep a changed pan type, filter supplier, loading mass range, or sample distribution rule under method change control.
+      </p>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        ALZRO&apos;s <Link href="/blog/halogen-moisture-analyzer-repeatability-reproducibility" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">repeatability and intermediate-precision guide</Link> explains how to study independently prepared portions, while the separate <Link href="/blog/halogen-moisture-analyzer-routine-verification" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">routine-verification plan</Link> covers weighing, heating, and whole-system checks. Use both layers, along with the core <Link href="/blog/halogen-moisture-analyzer-sample-preparation" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">sample-preparation workflow</Link>, rather than letting a tidy pan stand in for complete method control.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Recommendation</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Start with the instrument-approved pan and accessory set, then lock the tare, portion mass, and distribution into a material-specific method. Use disposable pans or filters only when the selected equipment and evidence support them; never import another manufacturer&apos;s mass, layer, or accessory setting without a study. An <Link href="/products/halogen-moisture-analyzer-al-1201" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">ALZRO halogen moisture analyzer</Link> can support rapid loss-on-drying work, but the method defines the result. For an uncertain sample behaviour or pan-loading problem, request a <Link href="/contact?type=recommendation" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">sample and method evaluation</Link> with the material, current pan or filter, preparation route, programme, endpoint, and the decision the result must support.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Sources</h2>
+      <ul className="mb-8 list-disc space-y-3 pl-6 text-sm leading-relaxed text-primary/80 marker:text-accent">
+        <li><SourceLink href="https://store.astm.org/e1868-26.html">ASTM E1868-26, Standard Test Method for Loss-On-Drying by Thermogravimetry</SourceLink>. Defines thermogravimetric loss on drying as mass lost under specified conditions and notes that the method does not identify the lost material.</li>
+        <li><SourceLink href="https://shop.sartorius.com/medias/Sartorius-Moisture-Analyzer.pdf?context=bWFzdGVyfGRvY3VtZW50c3w4NDA3Njc2fGFwcGxpY2F0aW9uL3BkZnxhREUxTDJneU5DODVOakl5TWpVME1UVTNPRFUwfGQyZmY3Zjk2NTRkYjY3NTU1ZjQ2NTEwMjg2NDE1YmNiMWY2NzAwMWFjOThhNDQzZjJiOWUzNGYzNGMxYjVhMjY">Sartorius MA160 Operating Instructions</SourceLink>. Model-specific guidance on disposable pans, sample distribution, filters, tare steps, and safe removal of hot pans.</li>
+        <li><SourceLink href="https://www.mt.com/dam/P5/labtec/05_Moisture_Analyzer/02_Advanced_Line/03_Documents/03_Operating_Instructions/MJ33-BA-en.pdf">METTLER TOLEDO MJ33 Operating Instructions</SourceLink>. Model-specific examples on sample mass, even pan coverage, and filters for liquid, melting, fatty, reflective, or skin-forming samples.</li>
+        <li><SourceLink href="https://www.nist.gov/publications/use-analytical-balances">NIST, Use of Analytical Balances</SourceLink>. Analytical-balance context for reducing evaporation and other losses during mass determination.</li>
+      </ul>
+    </>
+  );
+}
+
 export default async function BlogPostPage({ params }: Props) {
   const { slug } = await params;
   const post = getBlogPost(slug);
@@ -3827,6 +3906,7 @@ export default async function BlogPostPage({ params }: Props) {
   const isHalogenDataIntegrityArticle = slug === "halogen-moisture-analyzer-data-integrity-records";
   const isHalogenMeasurementUncertaintyArticle = slug === "halogen-moisture-analyzer-measurement-uncertainty";
   const isHalogenLaboratoryLocationArticle = slug === "halogen-moisture-analyzer-laboratory-location";
+  const isHalogenSamplePansAndLoadingArticle = slug === "halogen-moisture-analyzer-sample-pans-loading";
   const isPlasticResinMoistureTestingArticle = slug === "plastic-resin-moisture-testing-halogen-vs-water-methods";
   const isHalogenRoutineVerificationArticle = slug === "halogen-moisture-analyzer-routine-verification";
   const isHalogenVsKarlFischerArticle = slug === "halogen-moisture-analyzer-vs-karl-fischer";
@@ -3883,6 +3963,8 @@ export default async function BlogPostPage({ params }: Props) {
           </p>
           {slug === "wood-fiberboard-hot-press-moisture-control" ? (
             <WoodFiberboardArticle />
+          ) : isHalogenSamplePansAndLoadingArticle ? (
+            <HalogenSamplePansAndLoadingArticle />
           ) : isHalogenMethodTransferArticle ? (
             <HalogenMethodTransferArticle />
           ) : isHalogenTroubleshootingArticle ? (
