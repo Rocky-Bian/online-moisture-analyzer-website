@@ -12,7 +12,7 @@ const path = "/resources/online-vs-halogen-moisture-analyzer";
 export const metadata = createMetadata({
   title: "Online vs Halogen Moisture Analyzer: Which Method Fits?",
   description:
-    "Compare online NIR or microwave moisture analyzers with halogen laboratory analyzers by sampling, response, installation, calibration, limitations, and use case.",
+    "Compare online NIR moisture analyzers with halogen laboratory analyzers by sampling, response, installation, calibration, limitations, and use case.",
   path,
   keywords: [
     "online moisture analyzer vs halogen moisture analyzer",
@@ -79,14 +79,14 @@ export default function OnlineVsHalogenPage() {
       <Section>
         <div className="mx-auto max-w-4xl">
           <p className="text-xl font-semibold leading-relaxed text-primary">
-            Select an online NIR or microwave analyzer when operators need a live moisture signal from the moving material. Select a halogen analyzer when the laboratory needs a rapid sample result. The two methods complement each other when the online model is calibrated and checked against a controlled reference method.
+            Select an online NIR analyzer when operators need a live moisture signal from the moving material. Select a halogen analyzer when the laboratory needs a rapid sample result. The two methods complement each other when the online model is calibrated and checked against a controlled reference method.
           </p>
           <div className="mt-10 overflow-x-auto rounded-sm border border-border shadow-sm">
             <table className="w-full min-w-[760px] border-collapse bg-white text-left text-sm">
               <thead className="bg-primary text-white">
                 <tr>
                   <th className="px-5 py-4">Decision factor</th>
-                  <th className="px-5 py-4">Online NIR / microwave</th>
+                  <th className="px-5 py-4">Online NIR</th>
                   <th className="px-5 py-4">Halogen laboratory analyzer</th>
                 </tr>
               </thead>

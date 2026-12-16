@@ -165,7 +165,11 @@ export function InquiryForm({
               <p className="mb-4 text-sm font-semibold text-primary">Process information</p>
               <div className="grid gap-4 sm:grid-cols-2">
                 <FormField label="Material *" name="material" required placeholder="e.g. rice straw, starch, sand" />
-                <FormField label="Expected moisture range *" name="moistureRange" required placeholder="e.g. 8-25%" />
+                {productName === "Online Particle Size Analyzer" ? (
+                  <FormField label="Particle size range *" name="particleSizeRange" required placeholder="e.g. 50–500 µm" />
+                ) : (
+                  <FormField label="Expected moisture range *" name="moistureRange" required placeholder="e.g. 8-25%" />
+                )}
                 <FormField label="Layer thickness / line speed" name="processGeometry" placeholder="e.g. 150 mm / 0.8 m/s" />
                 <FormField label="Material temperature" name="materialTemperature" placeholder="e.g. 45°C" />
                 <FormField label="Installation point" name="installationPoint" placeholder="Conveyor, chute, dryer outlet..." />
@@ -203,7 +207,7 @@ export function InquiryForm({
               id="message"
               name="message"
               rows={4}
-              placeholder="Describe your application, material type, moisture range, and process conditions..."
+              placeholder="Describe your application, material type, target range, and process conditions..."
               className="w-full rounded-sm border border-border px-4 py-2.5 text-sm focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent resize-none"
             />
           </div>

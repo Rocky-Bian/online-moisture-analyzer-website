@@ -8,7 +8,7 @@ import { createMetadata } from "@/lib/seo";
 export const metadata = createMetadata({
   title: "Contact Us",
   description:
-    "Contact ALZRO for moisture analyzer datasheets, application assessments, quotes, and engineering support.",
+    "Contact ALZRO for moisture and particle size analyzer datasheets, application assessments, quotes, and engineering support.",
   path: "/contact",
 });
 
@@ -26,7 +26,7 @@ export default async function ContactPage({ searchParams }: Props) {
         image={siteImages.contactBackground}
         label="Contact"
         title="Get in Touch with Our Engineering Team"
-        description="Request datasheets, application assessments, or speak directly with our moisture measurement specialists."
+        description="Request datasheets, application assessments, or speak directly with our application engineers."
       />
 
       <Section>

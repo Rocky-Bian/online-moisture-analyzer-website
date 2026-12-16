@@ -12,7 +12,7 @@ import { formatDate } from "@/lib/utils";
 export const metadata = createMetadata({
   title: "Moisture Measurement Resources",
   description:
-    "Selection guides, application notes, and case studies for online NIR, microwave, and halogen laboratory moisture measurement.",
+    "Selection guides, application notes, and case studies for online NIR and halogen laboratory moisture measurement.",
   path: "/blog",
 });
 

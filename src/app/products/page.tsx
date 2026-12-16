@@ -9,9 +9,9 @@ import { createMetadata } from "@/lib/seo";
 import { products } from "@/content/products";
 
 export const metadata = createMetadata({
-  title: "Online and Laboratory Moisture Analyzers",
+  title: "Moisture and Particle Size Analyzers",
   description:
-    "Online NIR and microwave moisture systems for process control, plus the AL-1201 halogen moisture analyzer for laboratory reference testing and calibration.",
+    "Online particle size and NIR moisture systems for process control, plus the AL-1201 halogen moisture analyzer for laboratory reference testing and calibration.",
   path: "/products",
 });
 
@@ -59,13 +59,13 @@ export default function ProductsPage() {
       <PageBanner
         image={siteImages.factoryApplication}
         label="Products"
-        title="Online and Laboratory Moisture Measurement"
-        description="Continuous process analyzers supported by fast laboratory reference testing for calibration, verification, and quality control."
+        title="Moisture and Particle Size Measurement"
+        description="Monitor moisture and particle size on the production line. Check moisture in individual samples with a laboratory halogen analyzer."
       />
 
       <Section>
         <SectionHeader
-          label="Online Moisture Measurement"
+          label="Online Process Measurement"
           title="Continuous Process Analyzers"
           description="Real-time measurement for conveyors, dryers, chutes, and other production-line measuring points."
           align="left"
@@ -93,7 +93,7 @@ export default function ProductsPage() {
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-muted">
               The halogen analyzer provides a fast reference result from a
-              prepared sample. Online NIR and microwave systems measure the
+              prepared sample. Online NIR systems measure the
               moving process continuously. Used together, they support
               commissioning, calibration checks, and routine quality control.
             </p>

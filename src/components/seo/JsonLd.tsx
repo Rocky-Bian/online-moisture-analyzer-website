@@ -24,7 +24,7 @@ export function organizationSchema() {
     url: "https://www.alzro.com",
     logo: "https://www.alzro.com/icon.svg",
     description:
-      "Online NIR and microwave moisture analyzers for industrial process control, plus halogen moisture analyzers for laboratory quality control, method development, and reference testing.",
+      "Online particle size and NIR moisture analyzers for industrial process control, plus halogen moisture analyzers for laboratory quality control, method development, and reference testing.",
     contactPoint: [
       {
         "@type": "ContactPoint",
@@ -104,7 +104,7 @@ export function productSchema(product: {
     category:
       product.category === "laboratory"
         ? "Laboratory Moisture Analyzer"
-        : "Industrial Online Moisture Analyzer",
+        : product.slug === "online-particle-size-analyzer" ? "Online Particle Size Analyzer" : "Industrial Online Moisture Analyzer",
   };
 }
 

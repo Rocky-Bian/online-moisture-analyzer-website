@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 
 const siteConfig = {
   name: "ALZRO",
-  title: "ALZRO — Industrial & Laboratory Moisture Analyzers",
+  title: "ALZRO — Moisture and Particle Size Analyzers",
   description:
-    "Online NIR and microwave moisture analyzers for industrial process control, plus halogen moisture analyzers for laboratory quality control and reference testing.",
+    "Online particle size and NIR moisture analyzers for industrial process control, plus halogen moisture analyzers for laboratory quality control and reference testing.",
   url: "https://www.alzro.com",
   ogImage: "/images/site-real/online-nir-moisture-analyzer-hero-clean-factory-conveyor.png",
   locale: "en_US",
@@ -62,7 +62,7 @@ export function createMetadata({
       "online moisture analyzer",
       "industrial moisture measurement",
       "NIR moisture sensor",
-      "microwave moisture analyzer",
+      "online particle size analyzer",
       "halogen moisture analyzer",
       "laboratory moisture analyzer",
       "moisture analyzer calibration",

@@ -75,7 +75,7 @@ export const industries: Industry[] = [
         alt: "Non-contact inspection window installation for powder moisture monitoring",
       },
     ],
-    recommendedProducts: ["online-nir-moisture-analyzer", "microwave-moisture-system"],
+    recommendedProducts: ["online-nir-moisture-analyzer"],
     caseStudy: {
       title: "Corn Starch Drying Application",
       challenge:
@@ -135,7 +135,7 @@ export const industries: Industry[] = [
         alt: "Conveyor installation showing probe and display for online moisture control",
       },
     ],
-    recommendedProducts: ["online-nir-moisture-analyzer", "microwave-moisture-system"],
+    recommendedProducts: ["online-nir-moisture-analyzer"],
     image: industryImages["grain-noodle-processing"],
   },
   {
@@ -186,7 +186,7 @@ export const industries: Industry[] = [
         alt: "Nano calcium carbonate process flow for online moisture control",
       },
     ],
-    recommendedProducts: ["online-nir-moisture-analyzer", "microwave-moisture-system"],
+    recommendedProducts: ["online-nir-moisture-analyzer"],
     caseStudy: {
       title: "Nano Calcium Carbonate Drying Control",
       challenge:
@@ -246,7 +246,7 @@ export const industries: Industry[] = [
         alt: "Sodium bicarbonate application photo for online moisture measurement",
       },
     ],
-    recommendedProducts: ["online-nir-moisture-analyzer", "microwave-moisture-system"],
+    recommendedProducts: ["online-nir-moisture-analyzer"],
     image: industryImages["baking-soda"],
   },
   {
@@ -297,7 +297,7 @@ export const industries: Industry[] = [
         alt: "Soda ash process flow for online moisture control",
       },
     ],
-    recommendedProducts: ["online-nir-moisture-analyzer", "microwave-moisture-system"],
+    recommendedProducts: ["online-nir-moisture-analyzer"],
     image: industryImages["soda-ash"],
   },
   {
@@ -348,7 +348,7 @@ export const industries: Industry[] = [
         alt: "Inspection window setup for non-contact measurement of ceramic or mineral powders",
       },
     ],
-    recommendedProducts: ["microwave-moisture-system", "online-nir-moisture-analyzer"],
+    recommendedProducts: ["online-nir-moisture-analyzer", "online-particle-size-analyzer"],
     image: industryImages["ceramics-mineral-powders"],
   },
   {
@@ -399,7 +399,7 @@ export const industries: Industry[] = [
         alt: "Field photo of an online NIR moisture meter on a PVC additive production line",
       },
     ],
-    recommendedProducts: ["online-nir-moisture-analyzer", "microwave-moisture-system"],
+    recommendedProducts: ["online-nir-moisture-analyzer"],
     caseStudy: {
       title: "PVC Additive Online Moisture Self-Control",
       challenge:
@@ -459,7 +459,7 @@ export const industries: Industry[] = [
         alt: "Fiber or bulk solid processing line using online moisture measurement",
       },
     ],
-    recommendedProducts: ["microwave-moisture-system"],
+    recommendedProducts: ["online-nir-moisture-analyzer", "online-particle-size-analyzer"],
     caseStudy: {
       title: "Washed Sand Moisture for Concrete Batching",
       challenge:
@@ -570,7 +570,7 @@ export const industries: Industry[] = [
         alt: "Online moisture analyzer used on a dextrin process line",
       },
     ],
-    recommendedProducts: ["online-nir-moisture-analyzer", "microwave-moisture-system"],
+    recommendedProducts: ["online-nir-moisture-analyzer"],
     image: industryImages["dextrin"],
   },
   {
@@ -621,7 +621,7 @@ export const industries: Industry[] = [
         alt: "Conveyor-based installation for bulk wood fiber moisture monitoring",
       },
     ],
-    recommendedProducts: ["microwave-moisture-system", "online-nir-moisture-analyzer"],
+    recommendedProducts: ["online-nir-moisture-analyzer"],
     image: industryImages["wood-fiber-board-materials"],
   },
   {
@@ -723,7 +723,7 @@ export const industries: Industry[] = [
         alt: "Bulk material conveyor probe used for continuous sinter moisture control",
       },
     ],
-    recommendedProducts: ["microwave-moisture-system", "online-nir-moisture-analyzer"],
+    recommendedProducts: ["online-nir-moisture-analyzer"],
     image: industryImages["sinter-mix"],
   },
   {
@@ -774,7 +774,7 @@ export const industries: Industry[] = [
         alt: "Sand and aggregate line using online moisture analysis for batching correction",
       },
     ],
-    recommendedProducts: ["microwave-moisture-system"],
+    recommendedProducts: ["online-nir-moisture-analyzer", "online-particle-size-analyzer"],
     image: industryImages["washed-sand-concrete-aggregates"],
   },
   {
@@ -876,7 +876,7 @@ export const industries: Industry[] = [
         alt: "Sand and glass-fiber style conveyor installation with online moisture analyzer",
       },
     ],
-    recommendedProducts: ["microwave-moisture-system", "online-nir-moisture-analyzer"],
+    recommendedProducts: ["online-nir-moisture-analyzer", "online-particle-size-analyzer"],
     image: industryImages["sand-glass-fiber"],
   },
   {

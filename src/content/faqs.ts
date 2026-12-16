@@ -51,17 +51,16 @@ export const faqs: FAQ[] = [
     id: "how-to-choose-industrial-moisture-analyzer",
     question: "How to choose an industrial moisture analyzer?",
     answer:
-      "Key selection points include: material type, expected moisture range, required accuracy, installation location, environmental conditions, and how you want to use the signal afterward. NIR is often preferred for non-contact measurement from above the material, while microwave is useful when deeper penetration into the bulk material is needed. Output needs such as RS232, 4-20mA, Ethernet, or other plant integration should also be confirmed early.",
+      "Key selection points include: material type, expected moisture range, required accuracy, installation location, environmental conditions, and how you want to use the signal afterward. NIR is often preferred for non-contact measurement from above the material. Output needs such as RS232, 4-20mA, Ethernet, or other plant integration should also be confirmed early.",
     category: "Selection",
     tags: ["selection guide", "industrial moisture analyzer"],
   },
   {
-    id: "microwave-vs-nir-moisture",
-    question: "Microwave vs NIR moisture measurement — which is better?",
-    answer:
-      "Neither technology is universally superior — the choice depends on your application. NIR excels at surface and near-surface moisture measurement of powders and coatings with fast response times and non-contact operation. Microwave technology penetrates deeper into bulk materials (up to 300mm), making it ideal for dense materials, high-moisture applications, and conveyor belt monitoring. NIR typically achieves ±0.1% accuracy on homogeneous materials; microwave achieves ±0.15-0.2% with better performance on heterogeneous bulk materials. Many installations combine both technologies at different process stages.",
+    id: "particle-size-monitoring",
+    question: "Where can an online particle size analyzer be installed?",
+    answer: "Look for a steady stream of particles striking a probe or a pipe wall. Typical locations include inclined chutes, conveyor transfers and pumped lines. Send a short video and a recent particle size report for a feasibility review.",
     category: "Technology",
-    tags: ["microwave", "NIR", "comparison"],
+    tags: ["particle size", "D50", "D90"],
   },
   {
     id: "plc-scada-integration",

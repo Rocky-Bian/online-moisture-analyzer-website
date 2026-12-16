@@ -9,7 +9,7 @@ import { createMetadata } from "@/lib/seo";
 export const metadata = createMetadata({
   title: "About ALZRO",
   description:
-    "Learn about ALZRO, a supplier of online NIR and microwave analyzers for industrial processes and halogen moisture analyzers for laboratory quality control.",
+    "Learn about ALZRO, a supplier of online NIR moisture and acoustic particle size analyzers for industrial processes and halogen moisture analyzers for laboratory quality control.",
   path: "/about",
 });
 
@@ -18,7 +18,7 @@ const strengths = [
     icon: Microscope,
     title: "Measurement Expertise",
     description:
-      "We connect online NIR and microwave process measurement with halogen laboratory reference testing.",
+      "We connect online particle size and NIR moisture measurement with halogen laboratory reference testing.",
   },
   {
     icon: Globe,
@@ -41,8 +41,8 @@ const strengths = [
 ];
 
 const workflow = [
-  { step: "01", event: "Review the material, target moisture range, and process pain point" },
-  { step: "02", event: "Select online NIR, microwave, or halogen laboratory measurement based on the decision required" },
+  { step: "01", event: "Review the material, target target range, and process pain point" },
+  { step: "02", event: "Select online NIR, acoustic particle sizing, or halogen laboratory measurement based on the decision required" },
   { step: "03", event: "Confirm installation or sample method, communication output, and calibration plan" },
   { step: "04", event: "Support commissioning, verification, operator use, and routine maintenance" },
 ];
@@ -54,7 +54,7 @@ export default function AboutPage() {
         image={siteImages.aboutBackground}
         label="About ALZRO"
         title="Industrial and Laboratory Moisture Measurement"
-        description="ALZRO supplies online NIR and microwave analyzers for continuous process control and halogen analyzers for rapid laboratory quality control and reference testing."
+        description="ALZRO supplies online NIR moisture and acoustic particle size analyzers for continuous process control and halogen analyzers for rapid laboratory quality control and reference testing."
       />
 
       <Section>
@@ -75,7 +75,7 @@ export default function AboutPage() {
               signal will be used by operators, PLC systems, or quality teams.
             </p>
             <p className="mt-4 text-muted leading-relaxed">
-              From near-infrared surface measurement and microwave bulk-moisture
+              From near-infrared surface measurement and acoustic particle size
               monitoring to halogen loss-on-drying tests, we help customers choose
               the method that matches the operating decision. The goal is to reduce
               delayed checks, stabilize product quality, build dependable reference
@@ -86,7 +86,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-2 gap-4">
             {[
               { value: 60, suffix: "/s", label: "NIR Measurement Rate" },
-              { value: 80, suffix: "%", label: "Microwave Moisture Range" },
+              { value: 120, suffix: " g", label: "Halogen Analyzer Capacity" },
               { value: 4, suffix: "", label: "Industrial Output Paths" },
               { value: 18, suffix: "+", label: "Application Fields" },
             ].map((stat) => (
@@ -156,7 +156,7 @@ export default function AboutPage() {
 
       <CTASection
         headline="Discuss Your Moisture Measurement Project"
-        description="Tell us your material, process or laboratory method, and control objective. We will help review whether online NIR, microwave, or halogen measurement is the better fit."
+        description="Tell us your material, process or laboratory method, and control objective. We will help review whether online NIR, acoustic particle sizing, or halogen measurement is the better fit."
         primaryLabel="Contact Us"
         primaryHref="/contact"
       />

@@ -10,7 +10,7 @@ import { FadeIn } from "@/components/ui/AnimatedCounter";
 
 const methodIcons: Record<string, React.ElementType> = {
   "Near-Infrared (NIR) Spectroscopy": Radio,
-  "Microwave Transmission Technology": Gauge,
+  "Acoustic Particle Sizing": Gauge,
   "Laboratory Halogen Loss-on-Drying": FlaskConical,
 };
 
@@ -24,8 +24,8 @@ export function ProductShowcase() {
     <Section id="products">
       <SectionHeader
         label="Products"
-        title="Online and Laboratory Moisture Measurement"
-        description="Continuous online analyzers for process control, supported by rapid halogen testing for laboratory quality control, calibration, and verification."
+        title="Moisture and Particle Size Measurement"
+        description="Monitor moisture and particle size on the production line. Check moisture in individual samples with a laboratory halogen analyzer."
       />
 
       <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
@@ -57,7 +57,7 @@ export function ProductShowcase() {
 
                   <div className="mt-4 grid grid-cols-2 gap-3 border-t border-border pt-4">
                     <div>
-                      <p className="text-xs text-muted-light">Accuracy</p>
+                      <p className="text-xs text-muted-light">{product.slug === "online-particle-size-analyzer" ? "Size range" : "Accuracy"}</p>
                       <p className="text-sm font-bold text-primary">
                         {product.accuracy}
                       </p>
@@ -103,8 +103,8 @@ export function ProductShowcase() {
               </h3>
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">
                 Fast sample-based reference testing for quality control,
-                commissioning, and routine verification of online NIR or
-                microwave moisture measurements.
+                commissioning, and routine verification of online NIR
+                moisture measurements.
               </p>
               <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm text-primary">
                 <span><strong>120 g</strong> capacity</span>

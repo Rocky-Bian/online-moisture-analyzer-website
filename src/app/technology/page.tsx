@@ -18,7 +18,7 @@ import { createMetadata } from "@/lib/seo";
 export const metadata = createMetadata({
   title: "Technology",
   description:
-    "Online moisture measurement technology including NIR spectroscopy, microwave sensing, and practical integration options for industrial process lines.",
+    "Online moisture measurement technology including NIR spectroscopy, acoustic particle sizing, and practical integration options for industrial process lines.",
   path: "/technology",
 });
 
@@ -39,10 +39,10 @@ const technologies = [
   },
   {
     icon: Wifi,
-    title: "Microwave Sensing",
+    title: "Acoustic Particle Sizing",
     description:
-      "Microwave sensing is useful when the project needs deeper penetration into bulk material rather than a surface-focused non-contact reading.",
-    specs: ["0.1–80% range", "300mm penetration", "Belt monitoring", "IP67 enclosure"],
+      "The sensor picks up vibrations from particle impacts to monitor size distribution as material flows.",
+    specs: ["D50 and D90", "10 µm to 50 mm across applications", "In-stream or wall-mounted sensing"],
   },
   {
     icon: Brain,
@@ -80,8 +80,8 @@ export default function TechnologyPage() {
       <PageBanner
         image={siteImages.aiIndustrial}
         label="Technology"
-        title="Advanced Moisture Sensing Technology"
-        description="A practical overview of NIR and microwave moisture measurement, typical installation logic, and common signal-integration needs for process lines."
+        title="Moisture and Particle Size Measurement"
+        description="A practical overview of NIR moisture measurement and acoustic particle sizing, typical installation logic, and common signal-integration needs for process lines."
       />
 
       <Section>
@@ -101,9 +101,9 @@ export default function TechnologyPage() {
             />
             <p className="text-muted leading-relaxed">
               In practice, successful online measurement depends on matching
-              the process goal to the measurement method. Some lines need
-              non-contact NIR measurement above the product, while others
-              benefit more from deeper microwave penetration. The engineering
+              the process goal to the measurement method. NIR tracks moisture at the exposed surface.
+              Acoustic sensors use particle impacts to track size distribution.
+              The engineering
               decision should follow the material, line layout, and control
               objective rather than a one-size-fits-all template.
             </p>

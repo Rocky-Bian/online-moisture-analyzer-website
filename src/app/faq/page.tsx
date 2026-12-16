@@ -10,7 +10,7 @@ import { faqs, faqCategories } from "@/content/faqs";
 export const metadata = createMetadata({
   title: "Frequently Asked Questions",
   description:
-    "Technical FAQ about online moisture analyzers, NIR and microwave measurement, industrial applications, and system integration.",
+    "Technical FAQ about online moisture analyzers, NIR measurement, industrial applications, and system integration.",
   path: "/faq",
 });
 

@@ -35,6 +35,7 @@ export async function generateMetadata({ params }: Props) {
     keywords:
       product.category === "laboratory"
         ? ["halogen moisture analyzer price", "rapid moisture tester", "loss on drying analyzer"]
+        : product.slug === "online-particle-size-analyzer" ? ["acoustic particle size analyzer", "online particle size distribution", "D50 and D90 monitoring"]
         : ["inline moisture sensor", "real-time moisture measurement", `${product.method} moisture analyzer`],
   });
 }
@@ -202,15 +203,13 @@ export default async function ProductPage({ params }: Props) {
               src={
                 product.applicationImage
                   ? product.applicationImage
-                  : product.slug === "microwave-moisture-system"
-                  ? product.image
                   : siteImages.nirBeamEffect
               }
               alt={
                 isLaboratory
                   ? "AL-1201 halogen moisture analyzer used for laboratory reference testing and calibration"
-                  : product.slug === "microwave-moisture-system"
-                  ? "Microwave moisture measurement installation across a conveyor-belt bulk material stream"
+                  : product.slug === "online-particle-size-analyzer"
+                  ? "Particle monitoring at a sand processing plant"
                   : "Online NIR moisture analyzer installed outside an inspection window for non-contact measurement"
               }
               variant="industry"

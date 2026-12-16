@@ -12,7 +12,7 @@ export const mainNav = [
 export const footerLinks = {
   products: [
     { label: "Online NIR Moisture Analyzer", href: "/products/online-nir-moisture-analyzer" },
-    { label: "Microwave Moisture System", href: "/products/microwave-moisture-system" },
+    { label: "Online Particle Size Analyzer", href: "/products/online-particle-size-analyzer" },
     { label: "AL-1201 Halogen Moisture Analyzer", href: "/products/halogen-moisture-analyzer-al-1201" },
   ],
   industries: [
