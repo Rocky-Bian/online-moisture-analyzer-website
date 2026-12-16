@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { products } from "@/content/products";
 import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
 
@@ -22,6 +23,7 @@ export function InquiryForm({
   const [submitted, setSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState("");
+  const submission = useRef({ data: "", id: "" });
 
   if (submitted) {
     return (
@@ -43,13 +45,13 @@ export function InquiryForm({
 
         const form = e.currentTarget;
         const formData = new FormData(form);
-        formData.append("_subject", "New inquiry from ALZRO website");
-        formData.append("_template", "table");
-        formData.append("_captcha", "false");
-        formData.append("sourcePage", window.location.href);
+        formData.append("sourcePage", window.location.origin + window.location.pathname);
 
         try {
-          const response = await fetch("https://formsubmit.co/ajax/rocky@alzro.com", {
+          const data = JSON.stringify([...formData.entries()]);
+          if (submission.current.data !== data) submission.current = { data, id: crypto.randomUUID() };
+          formData.append("submissionId", submission.current.id);
+          const response = await fetch("/api/inquiries", {
             method: "POST",
             body: formData,
             headers: {
@@ -57,14 +59,14 @@ export function InquiryForm({
             },
           });
 
-          if (!response.ok) {
+          if (!response.ok || (await response.json()).saved !== true) {
             throw new Error("Unable to submit inquiry");
           }
 
           setSubmitted(true);
           window.gtag?.("event", "generate_lead", {
             inquiry_type: String(formData.get("inquiryType") ?? defaultType),
-            product: productName ?? "general",
+            product: String(formData.get("product") || "general"),
             product_category: productCategory ?? "unspecified",
           });
         } catch {
@@ -153,6 +155,15 @@ export function InquiryForm({
             </select>
           </div>
 
+          {!productName && (
+            <label className="block text-sm font-medium text-primary">
+              Product of interest
+              <select name="product" className="mt-1 w-full rounded-sm border border-border bg-white px-4 py-2.5">
+                <option value="">General / Help me choose</option>
+                {products.map(product => <option key={product.slug} value={product.name}>{product.name}</option>)}
+              </select>
+            </label>
+          )}
           {productName && (
             <input type="hidden" name="product" value={productName} />
           )}

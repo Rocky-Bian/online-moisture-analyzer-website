@@ -42,9 +42,10 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-bold text-primary">Data Sharing</h2>
             <p className="mt-3">
-              We do not sell your information. We may share it only with internal
-              sales, engineering, or service teams involved in responding to your
-              request.
+              We do not sell your information. Our sales, engineering and service
+              teams use your inquiry to respond to you. Vercel processes the form,
+              Supabase stores the inquiry and FormSubmit forwards email notifications
+              to our team.
             </p>
           </section>
 
