@@ -44,7 +44,7 @@ export default function PrivacyPage() {
             <p className="mt-3">
               We do not sell your information. Our sales, engineering and service
               teams use your inquiry to respond to you. Vercel processes the form,
-              Supabase stores the inquiry and FormSubmit forwards email notifications
+              Supabase stores the inquiry and NetEase Enterprise Mail or FormSubmit forwards email notifications
               to our team.
             </p>
           </section>

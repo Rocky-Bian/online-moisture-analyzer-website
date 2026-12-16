@@ -1,3 +1,5 @@
+import nodemailer from "nodemailer";
+
 const fields = [
   "firstName", "lastName", "email", "company", "product", "productLine",
   "inquiryType", "country", "message", "sourcePage", "material", "moistureRange",
@@ -45,15 +47,38 @@ export async function POST(request: Request) {
   let accepted = false;
   let code = 0;
   try {
-    const response = await fetch("https://formsubmit.co/ajax/rocky@alzro.com", {
-      method: "POST", signal: AbortSignal.timeout(6500),
-      headers: { "Content-Type": "application/json", Accept: "application/json", Referer: "https://www.alzro.com/contact" },
-      body: JSON.stringify({ ...details, product, reference: id,
-        _subject: "New inquiry from ALZRO website", _captcha: "false", _template: "table" }),
-    });
-    code = response.status;
-    accepted = response.ok && String((await response.json()).success) === "true";
-  } catch { /* Keep the failed state for review. */ }
+    const pass = process.env.ALZRO_SMTP_AUTH_CODE?.trim();
+    if (pass) {
+      const user = "rocky@alzro.com";
+      const smtp = nodemailer.createTransport({
+        host: "hwsmtp.qiye.163.com", port: 465, secure: true,
+        auth: { user, pass }, connectionTimeout: 6000, greetingTimeout: 5000,
+        socketTimeout: 10000,
+      });
+      const result = await smtp.sendMail({
+        from: user, to: user,
+        replyTo: /^[a-z0-9._+%-]+@[a-z0-9.-]+$/i.test(email) ? email : undefined,
+        subject: "New inquiry from ALZRO website",
+        text: Object.entries({ ...details, product, reference: id })
+          .map(([name, value]) => `${name}: ${value}`).join("\n"),
+      });
+      accepted = result.accepted.length === 1;
+      code = Number.parseInt(result.response, 10) || 0;
+    } else {
+      const response = await fetch("https://formsubmit.co/ajax/rocky@alzro.com", {
+        method: "POST", signal: AbortSignal.timeout(6500),
+        headers: { "Content-Type": "application/json", Accept: "application/json", Referer: "https://www.alzro.com/contact" },
+        body: JSON.stringify({ ...details, product, reference: id,
+          _subject: "New inquiry from ALZRO website", _captcha: "false", _template: "table" }),
+      });
+      code = response.status;
+      accepted = response.ok && String((await response.json()).success) === "true";
+    }
+  } catch (error) {
+    if (error instanceof Error && "responseCode" in error && typeof error.responseCode === "number") {
+      code = error.responseCode;
+    }
+  }
   if (!accepted) console.error("Inquiry notification failed", id, code);
   const updated = await fetch(table + "?id=eq." + id, {
     method: "PATCH", headers, signal: AbortSignal.timeout(3000),
