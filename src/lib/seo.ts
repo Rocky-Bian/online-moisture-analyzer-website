@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 
 const siteConfig = {
   name: "ALZRO",
-  title: "ALZRO — Moisture and Particle Size Analyzers",
+  title: "ALZRO — Moisture, Particle Size and Liquid Interface Detection",
   description:
-    "Online particle size and NIR moisture analyzers for industrial process control, plus halogen moisture analyzers for laboratory quality control and reference testing.",
+    "Ultrasonic liquid interface detectors, particle size analyzers and NIR moisture analyzers for industrial process control, plus halogen moisture analyzers for laboratory quality control and reference testing.",
   url: "https://www.alzro.com",
   ogImage: "/images/site-real/online-nir-moisture-analyzer-hero-clean-factory-conveyor.png",
   locale: "en_US",

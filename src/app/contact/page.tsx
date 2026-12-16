@@ -8,7 +8,7 @@ import { createMetadata } from "@/lib/seo";
 export const metadata = createMetadata({
   title: "Contact Us",
   description:
-    "Contact ALZRO for moisture and particle size analyzer datasheets, application assessments, quotes, and engineering support.",
+    "Contact ALZRO for process instrument datasheets, application assessments, quotes, and engineering support.",
   path: "/contact",
 });
 

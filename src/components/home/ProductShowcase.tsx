@@ -24,11 +24,11 @@ export function ProductShowcase() {
     <Section id="products">
       <SectionHeader
         label="Products"
-        title="Moisture and Particle Size Measurement"
-        description="Monitor moisture and particle size on the production line. Check moisture in individual samples with a laboratory halogen analyzer."
+        title="Moisture, Particle Size and Liquid Interface Detection"
+        description="Track moisture, particle size and liquid phase transitions on the production line. Check moisture in individual samples with a laboratory halogen analyzer."
       />
 
-      <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
+      <div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-2 lg:grid-cols-3">
         {onlineProducts.map((product, i) => {
           const MethodIcon = methodIcons[product.method] ?? Gauge;
           return (
@@ -57,7 +57,7 @@ export function ProductShowcase() {
 
                   <div className="mt-4 grid grid-cols-2 gap-3 border-t border-border pt-4">
                     <div>
-                      <p className="text-xs text-muted-light">{product.slug === "online-particle-size-analyzer" ? "Size range" : "Accuracy"}</p>
+                      <p className="text-xs text-muted-light">{product.metricLabel ?? (product.slug === "online-particle-size-analyzer" ? "Size range" : "Accuracy")}</p>
                       <p className="text-sm font-bold text-primary">
                         {product.accuracy}
                       </p>

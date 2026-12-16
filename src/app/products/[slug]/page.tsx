@@ -35,6 +35,7 @@ export async function generateMetadata({ params }: Props) {
     keywords:
       product.category === "laboratory"
         ? ["halogen moisture analyzer price", "rapid moisture tester", "loss on drying analyzer"]
+        : product.model === "GMLIL-L3000" ? ["ultrasonic liquid interface detector", "reactor discharge phase separation", "GMLIL-L3000"]
         : product.slug === "online-particle-size-analyzer" ? ["acoustic particle size analyzer", "online particle size distribution", "D50 and D90 monitoring"]
         : ["inline moisture sensor", "real-time moisture measurement", `${product.method} moisture analyzer`],
   });
@@ -45,7 +46,12 @@ export default async function ProductPage({ params }: Props) {
   const product = getProduct(slug);
   if (!product) notFound();
 
-  const relatedFaqs = getFeaturedFAQs(3);
+  const isInterface = product.model === "GMLIL-L3000";
+  const relatedFaqs = isInterface ? [
+    { id: "phase-location", category: "Applications", question: "What does the detector show?", answer: "It identifies the liquid passing through the outlet at that moment. The trend helps operators see when the next phase arrives." },
+    { id: "phase-setup", category: "Selection", question: "Can it distinguish an intermediate layer?", answer: "Yes, if the intermediate layer has a distinct acoustic response. Check this during calibration with the actual liquids." },
+    { id: "phase-output", category: "Integration", question: "How does the signal reach the DCS?", answer: "The standard instrument uses a passive 4–20 mA output. Switching and Modbus RTU outputs are optional." },
+  ] : getFeaturedFAQs(3);
   const relatedPosts = getFeaturedPosts(2);
   const otherProducts = products.filter((p) => p.slug !== slug);
   const isLaboratory = product.category === "laboratory";
@@ -208,6 +214,7 @@ export default async function ProductPage({ params }: Props) {
               alt={
                 isLaboratory
                   ? "AL-1201 halogen moisture analyzer used for laboratory reference testing and calibration"
+                  : isInterface ? "GMLIL-L3000 mounted beside the discharge sight glass"
                   : product.slug === "online-particle-size-analyzer"
                   ? "Particle monitoring at a sand processing plant"
                   : "Online NIR moisture analyzer installed outside an inspection window for non-contact measurement"
@@ -369,7 +376,7 @@ export default async function ProductPage({ params }: Props) {
               </div>
             </div>
 
-            <div>
+            {!isInterface && <div>
               <h3 className="text-lg font-bold text-primary mb-4">
                 Related Articles
               </h3>
@@ -389,7 +396,7 @@ export default async function ProductPage({ params }: Props) {
                   </Link>
                 ))}
               </div>
-            </div>
+            </div>}
           </div>
         </div>
       </Section>
@@ -401,7 +408,7 @@ export default async function ProductPage({ params }: Props) {
             label="Related Products"
             title="Explore Other Solutions"
           />
-          <div className="grid gap-6 sm:grid-cols-2">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {otherProducts.map((p) => (
               <Link
                 key={p.slug}

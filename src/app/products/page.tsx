@@ -9,9 +9,9 @@ import { createMetadata } from "@/lib/seo";
 import { products } from "@/content/products";
 
 export const metadata = createMetadata({
-  title: "Moisture and Particle Size Analyzers",
+  title: "Moisture, Particle Size and Liquid Interface Detection",
   description:
-    "Online particle size and NIR moisture systems for process control, plus the AL-1201 halogen moisture analyzer for laboratory reference testing and calibration.",
+    "Ultrasonic liquid interface detectors, particle size and NIR moisture systems for process control, plus the AL-1201 halogen moisture analyzer for laboratory reference testing and calibration.",
   path: "/products",
 });
 
@@ -59,8 +59,8 @@ export default function ProductsPage() {
       <PageBanner
         image={siteImages.factoryApplication}
         label="Products"
-        title="Moisture and Particle Size Measurement"
-        description="Monitor moisture and particle size on the production line. Check moisture in individual samples with a laboratory halogen analyzer."
+        title="Moisture, Particle Size and Liquid Interface Detection"
+        description="Track moisture, particle size and liquid phase transitions on the production line. Check moisture in individual samples with a laboratory halogen analyzer."
       />
 
       <Section>
@@ -70,7 +70,7 @@ export default function ProductsPage() {
           description="Real-time measurement for conveyors, dryers, chutes, and other production-line measuring points."
           align="left"
         />
-        <div className="grid gap-8 lg:grid-cols-2">
+        <div className="grid gap-8 lg:grid-cols-3">
           {onlineProducts.map(productCard)}
         </div>
       </Section>

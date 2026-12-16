@@ -24,7 +24,7 @@ export function organizationSchema() {
     url: "https://www.alzro.com",
     logo: "https://www.alzro.com/icon.svg",
     description:
-      "Online particle size and NIR moisture analyzers for industrial process control, plus halogen moisture analyzers for laboratory quality control, method development, and reference testing.",
+      "Ultrasonic liquid interface detectors, particle size analyzers and NIR moisture analyzers for industrial process control, plus halogen moisture analyzers for laboratory quality control, method development, and reference testing.",
     contactPoint: [
       {
         "@type": "ContactPoint",
@@ -94,7 +94,7 @@ export function productSchema(product: {
     name: product.name,
     description: product.description,
     brand: { "@type": "Brand", name: "ALZRO" },
-    manufacturer: { "@type": "Organization", name: "ALZRO" },
+    manufacturer: product.model === "GMLIL-L3000" ? undefined : { "@type": "Organization", name: "ALZRO" },
     model: product.model ?? product.name,
     sku: product.model ?? product.slug,
     image: product.image
@@ -104,6 +104,7 @@ export function productSchema(product: {
     category:
       product.category === "laboratory"
         ? "Laboratory Moisture Analyzer"
+        : product.model === "GMLIL-L3000" ? "Ultrasonic Liquid Interface Detector"
         : product.slug === "online-particle-size-analyzer" ? "Online Particle Size Analyzer" : "Industrial Online Moisture Analyzer",
   };
 }

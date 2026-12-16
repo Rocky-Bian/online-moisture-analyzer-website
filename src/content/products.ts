@@ -1,6 +1,8 @@
 import { productImages } from "@/lib/images";
 
 export interface Product {
+  model?: string;
+  metricLabel?: string;
   slug: string;
   category: "online" | "laboratory";
   name: string;
@@ -147,6 +149,52 @@ export const products: Product[] = [
     applicationImage: "/images/site-real/particle-installation.jpg",
     heroImage: "particle-sizing",
     image: productImages["online-particle-size-analyzer"],
+  },
+  {
+    slug: "gmlil-l3000-ultrasonic-interface-detector",
+    model: "GMLIL-L3000",
+    category: "online",
+    name: "GMLIL-L3000 Ultrasonic Liquid Interface Detector",
+    tagline: "Identify light, intermediate and heavy phases during reactor discharge",
+    description: "The ALZRO GMLIL-L3000 monitors liquid as it drains through the reactor outlet. Changes in ultrasonic signal strength and echo timing indicate when one phase gives way to another. Operators can use the local trend or send the signal to a plant control system to guide valve switching.",
+    metricLabel: "Fastest response",
+    accuracy: "≤ 200 ms",
+    method: "Ultrasonic Phase Detection",
+    applications: [
+      "Detect the end of a heavy-phase drain after settling",
+      "Route the intermediate fraction to a separate collection vessel",
+      "Monitor the transition to the light phase during batch discharge",
+    ],
+    features: [
+      "Distinguish up to three phases using reference signals from the actual liquids",
+      "Follow signal strength and trends on a 2.4-inch color LCD",
+      "Connect to a DCS using a passive 4–20 mA output",
+      "Choose a flanged spool or wafer connection to suit the outlet piping",
+      "Select stainless steel or fluoropolymer lining based on chemical compatibility",
+      "Add switching outputs or RS485 with Modbus RTU when required",
+    ],
+    specifications: {
+      "Model": "GMLIL-L3000",
+      "Service": "Neutral, acidic or alkaline liquids with low adhesion",
+      "Process temperature": "−20 to 100 °C standard · −20 to 150 °C high-temperature version",
+      "Ambient temperature": "−20 to 50 °C",
+      "Process pressure": "Up to 1.0 MPa",
+      "Materials": "304 or 316L stainless steel, fluoropolymer-lined option",
+      "Fastest response": "≤ 200 ms",
+      "Signal resolution": "0.1% of full scale",
+      "Repeatability": "±0.2% of full scale",
+      "Standard output": "Passive 4–20 mA",
+      "Optional outputs": "Switching output, RS485 (Modbus RTU)",
+      "Power supply": "24 V DC",
+      "Enclosure / cable entry": "IP66 / M20 × 1.5",
+    },
+    installationOverview: "Install the measuring section in the discharge line below the reactor. Confirm flange dimensions, flow direction and space for the display. Account for the liquid travel time between the detector and the switching valve when setting up the control sequence.",
+    selectionInputs: ["Liquid phases and expected intermediate layer", "Pipe size, flange standard, pressure and temperature", "Outlet layout, valve position and required DCS signals"],
+    referenceGuidance: ["Record each known phase during commissioning.", "Check the thresholds against observed transitions over several discharge cycles."],
+    limitations: ["The detector identifies the phase at the outlet. It does not measure interface height inside the vessel.", "Confirm chemical compatibility and any hazardous-area documentation for the ordered configuration."],
+    image: "/images/site-real/gmlil-l3000.png",
+    applicationImage: "/images/site-real/gmlil-l3000-installation.jpg",
+    heroImage: "gmlil-l3000",
   },
   {
     slug: "halogen-moisture-analyzer-al-1201",

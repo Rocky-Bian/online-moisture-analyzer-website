@@ -160,7 +160,14 @@ export function InquiryForm({
             <input type="hidden" name="productLine" value={productCategory} />
           )}
 
-          {productCategory === "online" && (
+          {productName?.startsWith("GMLIL-L3000") ? (
+            <div className="grid gap-4 rounded-sm border border-border bg-surface p-4 sm:grid-cols-2">
+              <FormField label="Liquid phases *" name="liquidPhases" required placeholder="e.g. oil and water" />
+              <FormField label="Pipe size and flange" name="pipeSize" placeholder="e.g. DN50, PN16" />
+              <FormField label="Process temperature and pressure" name="conditions" placeholder="e.g. 60 °C, 0.3 MPa" />
+              <FormField label="Required output" name="communication" placeholder="4–20 mA, RS485 or switch" />
+            </div>
+          ) : productCategory === "online" && (
             <div className="rounded-sm border border-border bg-surface p-4">
               <p className="mb-4 text-sm font-semibold text-primary">Process information</p>
               <div className="grid gap-4 sm:grid-cols-2">

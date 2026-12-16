@@ -12,6 +12,7 @@ export const mainNav = [
 export const footerLinks = {
   products: [
     { label: "Online NIR Moisture Analyzer", href: "/products/online-nir-moisture-analyzer" },
+    { label: "Ultrasonic Liquid Interface Detector", href: "/products/gmlil-l3000-ultrasonic-interface-detector" },
     { label: "Online Particle Size Analyzer", href: "/products/online-particle-size-analyzer" },
     { label: "AL-1201 Halogen Moisture Analyzer", href: "/products/halogen-moisture-analyzer-al-1201" },
   ],

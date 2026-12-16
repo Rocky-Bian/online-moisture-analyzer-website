@@ -13,7 +13,7 @@ export function Footer() {
               <BrandLogo variant="light" className="h-12" />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/60">
-              Online particle size and NIR moisture measurement for industrial
+              Liquid interface, particle size and moisture monitoring for industrial
               process control, plus halogen analyzers for laboratory quality
               control, calibration, and rapid reference testing.
             </p>
