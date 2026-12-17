@@ -3716,6 +3716,105 @@ function HalogenSamplePansAndLoadingArticle() {
   );
 }
 
+function UltrasonicLiquidInterfaceCommissioningArticle() {
+  return (
+    <>
+      <h2 className="mb-4 text-2xl font-bold text-primary">Start with the decision at the outlet—not a tank-level assumption</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        A reactor or settler can contain layers, an emulsion band, entrained gas, solids, and changing flow conditions. An outlet-mounted detector answers a narrower operational question: which commissioned liquid signature is passing the measuring section now? This distinction matters. The U.S. EPA&apos;s process description of three-phase separation distinguishes phase interfaces used to regulate discharge from the separate process of separating oil, water, and gas. <SourceLink href="https://19january2021snapshot.epa.gov/sites/static/files/2015-06/documents/og_dd_int_final_1976_epa440-175-055a.pdf#page=25">Its separation guidance</SourceLink> is an example of why routing decisions depend on the actual outlet condition, not simply on a presumed vessel profile.</p>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        The <Link href="/products/gmlil-l3000-ultrasonic-interface-detector" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">ALZRO GMLIL-L3000 ultrasonic liquid interface detector</Link> is intended to follow light, intermediate, and heavy liquid phases as they pass through a reactor outlet. It is not an interface-height transmitter for the vessel and it does not establish composition, purity, mass balance, or separation efficiency. Use it as one measured input in a reviewed discharge sequence.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Understand what the ultrasonic signal can and cannot represent</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Ultrasonic sensing relies on the way a sound wave changes at a boundary between dissimilar media. NIST explains that a portion of an ultrasonic wave is reflected at an interface and that the reflection depends on the acoustic-impedance mismatch. <SourceLink href="https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote1247.pdf#page=121">That physical principle</SourceLink> supports phase discrimination, but it does not guarantee a unique signature for every process condition. Temperature, composition, bubbles, droplets, suspended solids, fouling, flow regime, and pipe installation can change the received signal.
+      </p>
+      <div className="mb-8 overflow-x-auto rounded-sm border border-border">
+        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+          <thead className="bg-primary text-white">
+            <tr><th className="px-4 py-3 font-semibold">Observed condition</th><th className="px-4 py-3 font-semibold">What an outlet detector can support</th><th className="px-4 py-3 font-semibold">What still needs separate evidence</th></tr>
+          </thead>
+          <tbody className="text-primary/80">
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Known light or heavy phase</th><td className="border-t border-border px-4 py-4">A commissioned indication that the outlet signal resembles the recorded phase condition.</td><td className="border-t border-border px-4 py-4">Product composition, contamination limit, and whether the receiving route is acceptable.</td></tr>
+            <tr className="bg-surface"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Intermediate or transition band</th><td className="border-t border-border px-4 py-4">A trend or threshold used to hold, divert, or collect an intermediate fraction according to the approved sequence.</td><td className="border-t border-border px-4 py-4">The band&apos;s volume, purity, stability, and the downstream disposition defined by the process owner.</td></tr>
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Unstable, noisy, or out-of-pattern signal</th><td className="border-t border-border px-4 py-4">A reason to alarm, hold the automatic step, and investigate the process or installation.</td><td className="border-t border-border px-4 py-4">The root cause and any decision to override, resume, or change separation conditions.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Research on ultrasonic interface detection shows why this commissioning step cannot be skipped: reflected waveforms depend on interface geometry and flow conditions, and bubbles or complex interfaces can make detection harder. <SourceLink href="https://www.sciencedirect.com/science/article/abs/pii/S095559861000052X">The flow-measurement study</SourceLink> reports these limitations for moving interfaces. Treat laboratory samples and observed collection results as the truth for the actual process, rather than importing thresholds from another liquid pair or line.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Place the measuring section so a transition can be acted on</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Install the detector in the discharge line below the reactor at a point where the actual routed stream passes the measuring section before the relevant switching valve. Confirm the ordered connection, materials, pressure and temperature rating, flow direction, orientation, display access, cable route, and chemical compatibility. The product&apos;s <Link href="/products/gmlil-l3000-ultrasonic-interface-detector" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">installation guidance and configuration limits</Link> remain the equipment-specific requirements.
+      </p>
+      <ul className="mb-6 list-disc space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:text-accent">
+        <li><strong>Measure the transport delay:</strong> record the volume and normal flow between the detector and the valve or branch. A detected transition is not at the destination instantly.</li>
+        <li><strong>Check the hydraulic context:</strong> note pumps, control valves, restriction changes, bypasses, gas release, and flushes that can alter the mixture at the sensing point.</li>
+        <li><strong>Protect maintainability:</strong> give operators safe access for viewing, cleaning, inspection, and isolation under the site&apos;s procedures; do not create an inaccessible diagnostic point.</li>
+        <li><strong>Identify non-routine streams:</strong> startup, shutdown, solvent wash, first drain, residual heel, and upset material may not match any normal phase signature.</li>
+      </ul>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Commission signatures from known process states</h2>
+      <ol className="mb-6 list-decimal space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:font-semibold marker:text-accent">
+        <li><strong>Define the routing objective:</strong> write which stream is intended for each receiver, what counts as the intermediate fraction, and who owns the acceptance decision.</li>
+        <li><strong>Document the real phase sequence:</strong> over several representative cycles, record batch identity, feed condition, settling time, operating temperature, outlet flow, valve positions, detector trend, sampled or observed outlet condition, and actual collection route.</li>
+        <li><strong>Record known phase references:</strong> capture the detector response for the confirmed light, intermediate, and heavy conditions. The GMLIL-L3000 product guidance calls for recording each known phase during commissioning; do not label an unverified signal solely from its position in a batch timeline.</li>
+        <li><strong>Set transition rules deliberately:</strong> choose thresholds, persistence time, hysteresis, and any hold or divert interval from the observed data. Review them against the real quality risk rather than tuning for a visually smooth trend.</li>
+        <li><strong>Challenge normal variation:</strong> repeat the review across expected operating temperature, flow, batch composition, and separation conditions. Revisit it after changes that can alter acoustic behavior or phase order.</li>
+        <li><strong>Approve the controlled record:</strong> retain configuration, references, DCS logic version, test results, alarm response, operator training, and change-control owner before unattended operation.</li>
+      </ol>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Build a supervised DCS sequence, not a single-signal switch</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        The GMLIL-L3000 can provide a passive 4–20 mA signal and, when specified, switching outputs or RS485 with Modbus RTU. Map the configured signal range, fault behavior, scaling, engineering units, update behavior, and communications status in the DCS before relying on it. The DCS should use the detector alongside known operating state, valve feedback, timers derived from measured transport delay, receiving-vessel readiness, and an explicit abnormal-signal response. ISA commissioning guidance emphasizes documenting measurement and valve characteristics and maintaining a traceable alarm list; apply those principles in the site&apos;s own control and alarm-management process. <SourceLink href="https://www.isa.org/web/acom/article/ask-the-automation-pros-what-are-some-automation-system-commissioning-best-practices-">Read the ISA commissioning guidance</SourceLink>.
+      </p>
+      <div className="mb-8 overflow-x-auto rounded-sm border border-border">
+        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+          <thead className="bg-primary text-white">
+            <tr><th className="px-4 py-3 font-semibold">DCS element</th><th className="px-4 py-3 font-semibold">Purpose</th><th className="px-4 py-3 font-semibold">Commissioning evidence</th></tr>
+          </thead>
+          <tbody className="text-primary/80">
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Phase trend and quality flag</th><td className="border-t border-border px-4 py-4">Shows the phase indication and whether the input is valid for the automatic sequence.</td><td className="border-t border-border px-4 py-4">Loop check, signal scaling, communications status, and observed response for known phase states.</td></tr>
+            <tr className="bg-surface"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Transition confirmation</th><td className="border-t border-border px-4 py-4">Avoids switching on a brief disturbance by applying approved persistence and state logic.</td><td className="border-t border-border px-4 py-4">Recorded transition trials, normal variation review, and approved threshold rationale.</td></tr>
+            <tr className="bg-white"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Route command and feedback</th><td className="border-t border-border px-4 py-4">Coordinates the valve or divert path after the confirmed transition and transport delay.</td><td className="border-t border-border px-4 py-4">Valve stroke and position feedback, route verification, receiver readiness, and manual-recovery test.</td></tr>
+            <tr className="bg-surface"><th className="border-t border-border px-4 py-4 font-semibold text-primary">Abnormal-state handling</th><td className="border-t border-border px-4 py-4">Defines alarm, hold, manual intervention, and the safe process response to lost or implausible input.</td><td className="border-t border-border px-4 py-4">Cause-and-effect review and process-safety approval where applicable.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Do not designate a routine phase detector as the only protective layer for a hazardous action. The required independent safeguards, instrumented functions, proof testing, and authorization depend on the process hazard review and the applicable site requirements. ISA&apos;s IEC 61511-based material addresses functional-safety systems as a separate framework; use qualified process-safety review wherever that framework applies. <SourceLink href="https://www.isa.org/getmedia/499d24e3-74fa-42cc-a619-3a0ba0ace7b4/s_182_preview-2.pdf">See the ISA safety standard preview</SourceLink>.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Commissioning checklist</h2>
+      <ul className="mb-6 list-disc space-y-3 pl-6 text-base leading-relaxed text-primary/80 marker:text-accent">
+        <li>The team has defined the outlet-routing decision and separated it from vessel interface-height measurement.</li>
+        <li>Process liquids, intermediate band, pipe dimensions, connection standard, temperature, pressure, materials, and compatibility have been reviewed.</li>
+        <li>Known light, intermediate, and heavy phase conditions have been observed and recorded over representative cycles.</li>
+        <li>Detector-to-valve transport delay, valve response, destination readiness, and feedback have been verified.</li>
+        <li>Signal scaling, fault behavior, thresholds, persistence, DCS logic, alarms, manual mode, and recovery actions have completed loop and functional checks.</li>
+        <li>Any hazardous-area, chemical-compatibility, and process-safety requirements have been confirmed for the ordered configuration and service.</li>
+      </ul>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Recommendation</h2>
+      <p className="mb-6 text-base leading-relaxed text-primary/80">
+        Commission an outlet-phase detector as a process-routing measurement: identify confirmed phase states at the discharge, quantify transition and transport timing, then apply the result through a reviewed DCS sequence with alarms and manual recovery. Do not use it as a proxy for tank interface height or a laboratory purity result. For a GMLIL-L3000 feasibility review, <Link href="/contact?type=engineer" className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-primary">share the liquid phases, expected intermediate layer, outlet dimensions, flow direction, valve location, operating temperature and pressure, and required DCS signals</Link>.
+      </p>
+
+      <h2 className="mb-4 mt-10 text-2xl font-bold text-primary">Sources</h2>
+      <ul className="mb-8 list-disc space-y-3 pl-6 text-sm leading-relaxed text-primary/80 marker:text-accent">
+        <li><SourceLink href="https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote1247.pdf#page=121">NIST Technical Note 1247, Ultrasonic Pulse Methods</SourceLink>. Describes reflection at dissimilar-material interfaces and the role of acoustic-impedance mismatch.</li>
+        <li><SourceLink href="https://www.sciencedirect.com/science/article/abs/pii/S095559861000052X">Murai et al., Ultrasonic Detection of Moving Interfaces in Gas–Liquid Two-Phase Flow</SourceLink>. Demonstrates flow- and interface-dependent limitations of ultrasonic interface detection.</li>
+        <li><SourceLink href="https://19january2021snapshot.epa.gov/sites/static/files/2015-06/documents/og_dd_int_final_1976_epa440-175-055a.pdf#page=25">U.S. EPA, Development Document for Oil and Gas Effluent Guidelines</SourceLink>. Process context for phase-interface detection and discharge control in multi-phase separation.</li>
+        <li><SourceLink href="https://www.isa.org/web/acom/article/ask-the-automation-pros-what-are-some-automation-system-commissioning-best-practices-">International Society of Automation, Automation System Commissioning Best Practices</SourceLink>. Current commissioning context for documented measurements, valve characteristics, and alarm references.</li>
+        <li><SourceLink href="https://www.isa.org/getmedia/499d24e3-74fa-42cc-a619-3a0ba0ace7b4/s_182_preview-2.pdf">ISA-84 / IEC 61511 functional-safety standard preview</SourceLink>. Identifies the separate functional-safety framework for process-industry safety instrumented systems.</li>
+      </ul>
+    </>
+  );
+}
+
 export default async function BlogPostPage({ params }: Props) {
   const { slug } = await params;
   const post = getBlogPost(slug);
@@ -3733,6 +3832,7 @@ export default async function BlogPostPage({ params }: Props) {
   const isHalogenMeasurementUncertaintyArticle = slug === "halogen-moisture-analyzer-measurement-uncertainty";
   const isHalogenLaboratoryLocationArticle = slug === "halogen-moisture-analyzer-laboratory-location";
   const isHalogenSamplePansAndLoadingArticle = slug === "halogen-moisture-analyzer-sample-pans-loading";
+  const isUltrasonicLiquidInterfaceCommissioningArticle = slug === "ultrasonic-liquid-interface-detector-commissioning-dcs";
   const isPlasticResinMoistureTestingArticle = slug === "plastic-resin-moisture-testing-halogen-vs-water-methods";
   const isHalogenRoutineVerificationArticle = slug === "halogen-moisture-analyzer-routine-verification";
   const isHalogenVsKarlFischerArticle = slug === "halogen-moisture-analyzer-vs-karl-fischer";
@@ -3789,6 +3889,8 @@ export default async function BlogPostPage({ params }: Props) {
           </p>
           {slug === "wood-fiberboard-hot-press-moisture-control" ? (
             <WoodFiberboardArticle />
+          ) : isUltrasonicLiquidInterfaceCommissioningArticle ? (
+            <UltrasonicLiquidInterfaceCommissioningArticle />
           ) : isHalogenSamplePansAndLoadingArticle ? (
             <HalogenSamplePansAndLoadingArticle />
           ) : isHalogenMethodTransferArticle ? (

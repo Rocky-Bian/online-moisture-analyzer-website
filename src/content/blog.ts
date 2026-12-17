@@ -13,6 +13,28 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "ultrasonic-liquid-interface-detector-commissioning-dcs",
+    title: "Ultrasonic Liquid Interface Detector Commissioning: Map Outlet Phases Before DCS Switching",
+    excerpt:
+      "Process and automation teams should commission an ultrasonic outlet-phase detector by first proving what the sensor sees at the actual reactor discharge—light phase, intermediate material, and heavy phase—then use observed transition timing to design a supervised valve sequence. This guide is for batch or campaign processes that route separated liquid fractions from a reactor outlet. The main limitation is fundamental: an outlet detector identifies the phase passing its measuring section; it does not measure interface height in the vessel, certify product purity, or safely control a valve without a process-specific sequence, permissives, and verification plan.",
+    metaDescription:
+      "Commission an ultrasonic reactor-outlet phase detector: map light, intermediate and heavy phases, set DCS switching logic, account for valve delay, and verify transitions.",
+    content: "technical guide",
+    category: "Process Integration Guide",
+    author: "Application Engineering Team",
+    publishedAt: "2026-12-17",
+    readTime: "9 min",
+    tags: [
+      "ultrasonic liquid interface detector commissioning",
+      "reactor outlet phase detection",
+      "DCS phase switching sequence",
+      "light intermediate heavy phase detection",
+      "liquid liquid separation monitoring",
+      "4-20 mA phase detector integration",
+      "reactor discharge valve control",
+    ],
+  },
+  {
     slug: "halogen-moisture-analyzer-sample-pans-loading",
     title: "Halogen Moisture Analyzer Sample Pans: Choose, Load, and Control Them",
     excerpt:
